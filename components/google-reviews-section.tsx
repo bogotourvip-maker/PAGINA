@@ -4,7 +4,7 @@ import Image from "next/image"
 import { Star, ExternalLink } from "lucide-react"
 
 const GOOGLE_PLACE_CID = "10206797686157246925"
-const GOOGLE_REVIEWS_URL = "https://g.page/r/Ceve1MQYCbOzEAE/review"
+const GOOGLE_REVIEWS_URL = "https://g.page/r/Ceve1MQYCbOzECE/review"
 const GOOGLE_EMBED_URL = `https://maps.google.com/maps?cid=${GOOGLE_PLACE_CID}&output=embed`
 
 const copy = {
