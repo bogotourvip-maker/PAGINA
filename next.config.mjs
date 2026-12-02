@@ -49,7 +49,7 @@ const nextConfig = {
   ],
   headers: async () => [
     {
-      source: "/:all*(svg|jpg|jpeg|png|webp|gif|ico)",
+      source: "/:all*(svg|jpg|jpeg|png|webp|gif|ico|mp4|webm)",
       headers: [
         { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
       ],

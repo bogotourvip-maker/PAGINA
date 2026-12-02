@@ -1,6 +1,6 @@
 "use client"
 
-import { useRef, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { Volume2, VolumeX } from "lucide-react"
 
 interface BogotaVideoSectionProps {
@@ -18,7 +18,25 @@ const VIDEO_POSTER = "/bogota-video-poster.jpg"
  */
 export function BogotaVideoSection({ translations: t }: BogotaVideoSectionProps) {
   const [muted, setMuted] = useState(true)
+  const [shouldLoad, setShouldLoad] = useState(false)
   const videoRef = useRef<HTMLVideoElement>(null)
+
+  // El video pesa ~5 MB: solo se descarga cuando la seccion se acerca a la pantalla.
+  useEffect(() => {
+    const video = videoRef.current
+    if (!video) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoad(true)
+          observer.disconnect()
+        }
+      },
+      { rootMargin: "300px 0px" },
+    )
+    observer.observe(video)
+    return () => observer.disconnect()
+  }, [])
 
   const toggleMute = () => {
     const video = videoRef.current
@@ -44,13 +62,13 @@ export function BogotaVideoSection({ translations: t }: BogotaVideoSectionProps)
           <video
             ref={videoRef}
             className="absolute inset-0 h-full w-full bg-black object-cover"
-            src={VIDEO_SRC}
+            src={shouldLoad ? VIDEO_SRC : undefined}
             poster={VIDEO_POSTER}
-            autoPlay
+            autoPlay={shouldLoad}
             loop
             muted
             playsInline
-            preload="metadata"
+            preload={shouldLoad ? "auto" : "none"}
           />
           <button
             type="button"
