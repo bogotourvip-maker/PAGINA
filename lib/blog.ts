@@ -21,6 +21,71 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "zipaquira-catedral-de-sal-guia-desde-bogota",
+    title: "Zipaquirá y la Catedral de Sal: guía completa para visitarla desde Bogotá",
+    excerpt:
+      "Un templo tallado bajo tierra, un pueblo colonial y la ruta más clásica de la Sabana de Bogotá. Todo lo que necesitas saber para visitar Zipaquirá en un día.",
+    category: "Alrededores",
+    heroImage: "/images/blog/catedral-de-sal-zipaquira.png",
+    author: "Equipo BogotourVIP",
+    date: "2026-12-02",
+    displayDate: "2 de diciembre de 2026",
+    readTime: "7 min",
+    content: [
+      {
+        paragraphs: [
+          "Si hay una excursión que define el turismo en los alrededores de Bogotá, es Zipaquirá. A unos 50 kilómetros al norte de la capital, este municipio de la Sabana guarda una de las obras más sorprendentes de Colombia: la Catedral de Sal, un templo construido dentro de una mina de sal a cerca de 180 metros bajo tierra. Sumado a su centro histórico colonial, Zipaquirá es la escapada perfecta para un día desde Bogotá.",
+        ],
+      },
+      {
+        heading: "Cómo llegar a Zipaquirá desde Bogotá",
+        paragraphs: [
+          "El trayecto por carretera toma entre una y una hora y media, según el tráfico de salida por el norte de la ciudad. Existen buses intermunicipales desde el Portal Norte y, los fines de semana, el Tren Turístico de la Sabana, una opción pintoresca pero con horarios fijos.",
+          "La forma más cómoda es el transporte privado: te recogen en tu hotel o apartamento, evitas transbordos y puedes combinar Zipaquirá con otros destinos de la Sabana el mismo día, como el Parque Jaime Duque o la Laguna de Guatavita.",
+        ],
+      },
+      {
+        heading: "La Catedral de Sal, la primera maravilla de Colombia",
+        paragraphs: [
+          "La actual Catedral de Sal fue inaugurada en 1995 en el interior de las antiguas galerías de explotación de la mina. El recorrido empieza con un Vía Crucis de 14 estaciones, cada una con una cruz tallada en la roca salina e iluminada con luces de colores que crean una atmósfera única.",
+          "Al final del descenso aparece la nave principal, con una enorme cruz tallada en la pared de sal y un espacio que impresiona por su escala. Además del templo, el complejo incluye un espejo de agua, un museo de la minería, un espectáculo de luces y una galería comercial con artesanías y esculturas en sal.",
+        ],
+      },
+      {
+        heading: "Qué ver en el pueblo de Zipaquirá",
+        paragraphs: [
+          "Después de la mina, vale la pena caminar por el centro histórico. La Plaza de los Comuneros, rodeada de casas coloniales con balcones de madera, está presidida por la Catedral Diocesana, una imponente iglesia de piedra. Las calles cercanas tienen cafés, panaderías y restaurantes de comida típica.",
+          "Zipaquirá también es parada obligada para los admiradores de Gabriel García Márquez: el Nobel colombiano estudió el bachillerato en el Liceo Nacional de esta ciudad, una etapa que recordó con cariño en sus memorias.",
+        ],
+      },
+      {
+        heading: "Consejos para tu visita",
+        paragraphs: [
+          "Lleva una chaqueta: dentro de la mina la temperatura es fresca y constante, y en la Sabana el clima cambia rápido. Usa zapatos cómodos, porque el recorrido implica caminar por túneles con algunas pendientes.",
+          "Llega temprano, sobre todo los fines de semana y festivos, cuando la afluencia de visitantes es mayor. Reserva al menos tres horas para la Catedral de Sal y una o dos para el pueblo y el almuerzo. Consulta los horarios y tarifas vigentes en el sitio oficial antes de viajar.",
+        ],
+      },
+      {
+        heading: "Zipaquirá con BogotourVIP",
+        paragraphs: [
+          "En BogotourVIP organizamos el tour a la Catedral de Sal de Zipaquirá con transporte privado desde Bogotá, conductor profesional y guía bilingüe en español e inglés. Te recogemos en tu hotel o en el Aeropuerto El Dorado, te esperamos durante la visita y ajustamos el recorrido a tu ritmo.",
+          "Si quieres aprovechar el día al máximo, podemos combinar Zipaquirá con Guatavita, el Parque Jaime Duque o un almuerzo típico en la Sabana. Escríbenos por WhatsApp y te ayudamos a planear tu ruta por Bogotá y sus alrededores.",
+        ],
+      },
+    ],
+    metaTitle: "Zipaquirá y la Catedral de Sal desde Bogotá | Guía y tour privado",
+    metaDescription:
+      "Guía para visitar Zipaquirá y la Catedral de Sal desde Bogotá: cómo llegar, qué ver en el pueblo, consejos y tour privado con transporte y guía bilingüe.",
+    keywords: [
+      "zipaquirá",
+      "catedral de sal zipaquirá",
+      "tour catedral de sal desde bogotá",
+      "cómo llegar a zipaquirá desde bogotá",
+      "qué hacer en zipaquirá",
+      "turismo alrededores de bogotá",
+    ],
+  },
+  {
     slug: "que-ver-en-bogota-lugares-imprescindibles",
     title: "10 lugares imprescindibles que ver en Bogotá",
     excerpt:
