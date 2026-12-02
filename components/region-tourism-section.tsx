@@ -13,7 +13,14 @@ type Copy = {
   intro: string
   zones: Zone[]
   closing: string
+  otherCitiesTitle: string
+  otherCitiesText: string
+  otherCities: string[]
+  otherCitiesCta: string
+  otherCitiesMessage: string
 }
+
+const WHATSAPP_NUMBER = "573108677635"
 
 const copy: Record<"es" | "en", Copy> = {
   es: {
@@ -53,6 +60,12 @@ const copy: Record<"es" | "en", Copy> = {
     ],
     closing:
       "¿No sabes qué visitar? Cuéntanos cuántos días tienes y armamos contigo el recorrido por Bogotá y sus alrededores.",
+    otherCitiesTitle: "¿Viajas a otras ciudades de Colombia?",
+    otherCitiesText:
+      "Nuestro fuerte es Bogotá y sus alrededores, pero también organizamos transporte turístico y viajes privados desde Bogotá hacia otros destinos del país. Escríbenos y te cotizamos el recorrido.",
+    otherCities: ["Medellín", "Eje Cafetero", "Cartagena", "Santa Marta", "Villavicencio", "Girardot"],
+    otherCitiesCta: "Cotizar viaje a otra ciudad",
+    otherCitiesMessage: "Hola, quiero cotizar un viaje desde Bogotá hacia otra ciudad de Colombia.",
   },
   en: {
     eyebrow: "Tourism in Bogotá and surroundings",
@@ -91,6 +104,12 @@ const copy: Record<"es" | "en", Copy> = {
     ],
     closing:
       "Not sure what to visit? Tell us how many days you have and we'll plan your route through Bogotá and its surroundings with you.",
+    otherCitiesTitle: "Traveling to other cities in Colombia?",
+    otherCitiesText:
+      "Bogotá and its surroundings are our specialty, but we also arrange tourist transport and private trips from Bogotá to other destinations in the country. Message us for a quote.",
+    otherCities: ["Medellín", "Coffee Region", "Cartagena", "Santa Marta", "Villavicencio", "Girardot"],
+    otherCitiesCta: "Quote a trip to another city",
+    otherCitiesMessage: "Hello, I'd like a quote for a trip from Bogotá to another city in Colombia.",
   },
 }
 
@@ -128,6 +147,33 @@ export function RegionTourismSection({ language }: { language: string }) {
         </ul>
 
         <p className="max-w-3xl text-pretty leading-relaxed text-muted-foreground">{t.closing}</p>
+
+        <aside
+          aria-labelledby="other-cities-title"
+          className="flex flex-col gap-5 rounded-2xl border border-dashed border-border bg-muted/40 p-6 md:flex-row md:items-center md:justify-between md:p-8"
+        >
+          <div className="flex max-w-2xl flex-col gap-3">
+            <h3 id="other-cities-title" className="text-balance text-xl font-semibold text-foreground md:text-2xl">
+              {t.otherCitiesTitle}
+            </h3>
+            <p className="text-pretty leading-relaxed text-muted-foreground">{t.otherCitiesText}</p>
+            <ul className="flex flex-wrap gap-2">
+              {t.otherCities.map((city) => (
+                <li key={city} className="rounded-full border border-border bg-background px-3 py-1 text-sm text-foreground">
+                  {city}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <a
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t.otherCitiesMessage)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center justify-center rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background transition-opacity hover:opacity-90"
+          >
+            {t.otherCitiesCta}
+          </a>
+        </aside>
       </div>
     </section>
   )

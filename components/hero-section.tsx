@@ -112,7 +112,7 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
             className="animate-slide-in-up font-playfair text-5xl font-bold leading-[1.02] text-balance text-ink-foreground opacity-0 sm:text-6xl md:text-7xl lg:text-8xl"
             style={{ animationDelay: "80ms" }}
           >
-            {translations.heroTitlePre} <span className="italic text-accent">Colombia</span> {translations.heroTitlePost}
+            {translations.heroTitlePre} <span className="italic text-accent">Bogotá</span> {translations.heroTitlePost}
           </h1>
 
           <p
