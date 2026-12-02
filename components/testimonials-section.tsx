@@ -44,14 +44,14 @@ export function TestimonialsSection({ translations: t }: TestimonialsSectionProp
       name: "Google Reviews",
       rating: "4.9",
       count: "120+",
-      href: "https://www.google.com/search?q=BogotourVIP",
+      href: "https://maps.app.goo.gl/5FJWqr7cSnTa4UGG6",
     },
     {
       logo: "/logos/tripadvisor.svg",
       name: "Tripadvisor",
       rating: "4.8",
       count: "85+",
-      href: "https://www.tripadvisor.com",
+      href: "https://www.tripadvisor.co/Attraction_Review-g294074-d25572583-Reviews-BogotourVIP-Bogota.html",
     },
   ]
 
