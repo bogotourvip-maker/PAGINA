@@ -15,6 +15,7 @@ import { ScrollProgress } from "@/components/scroll-progress"
 import { TrustBar } from "@/components/trust-bar"
 import { SocialProofSection } from "@/components/google-reviews-section"
 import { FaqSection } from "@/components/faq-section"
+import { RegionTourismSection } from "@/components/region-tourism-section"
 import { Reveal } from "@/components/reveal"
 
 // SSR habilitado: el HTML de estas secciones se renderiza en el servidor
@@ -183,6 +184,7 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
 
       {/* SEO: FAQ con schema FAQPage para resultados enriquecidos en Google */}
       <Reveal>
+        <RegionTourismSection language={language} />
         <FaqSection language={language} />
       </Reveal>
 

@@ -19,12 +19,25 @@ const _playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://bogotourvip.com"),
   title: {
-    default: "Tours en Bogotá | City Tour, Monserrate, Guatavita y Traslado Aeropuerto - BogotourVip",
+    default: "Turismo en Bogotá y alrededores | Tours privados y traslado aeropuerto - BogotourVip",
     template: "%s | BogotourVip",
   },
   description:
-    "Tours privados en Bogotá con guías que hablan español e inglés. City tour, Monserrate, La Candelaria, Laguna de Guatavita, Catedral de Sal de Zipaquirá, tour de café y traslado aeropuerto. Reserva por WhatsApp. Bogota private tours & airport transfer.",
+    "Turismo en Bogotá y sus alrededores con transporte privado y guías bilingües: city tour, Monserrate, La Candelaria, Catedral de Sal de Zipaquirá, Laguna de Guatavita, Villa de Leyva y traslado aeropuerto El Dorado. Reserva por WhatsApp.",
   keywords: [
+    // Español - turismo regional
+    "turismo en bogotá",
+    "turismo en bogotá y alrededores",
+    "qué visitar cerca de bogotá",
+    "lugares turísticos cerca de bogotá",
+    "planes cerca de bogotá",
+    "pueblos cerca de bogotá",
+    "escapadas desde bogotá",
+    "paseos de un día desde bogotá",
+    "turismo en cundinamarca",
+    "tours por la sabana de bogotá",
+    "agencia de turismo en bogotá",
+    "transporte privado para turistas en bogotá",
     // Español - alta intención
     "tours en bogotá",
     "city tour bogotá",
@@ -65,14 +78,18 @@ export const metadata: Metadata = {
     "gold museum bogota tour",
     "bogota food tour",
     "best things to do in bogota",
+    "bogota tourism",
+    "places to visit near bogota",
+    "tours around bogota",
+    "bogota private driver",
   ],
   alternates: {
     canonical: "https://bogotourvip.com",
   },
   openGraph: {
-    title: "Tours en Bogotá | City Tour, Monserrate, Guatavita y Traslado Aeropuerto",
+    title: "Turismo en Bogotá y alrededores | Tours privados - BogotourVip",
     description:
-      "Tours privados en Bogotá con guías bilingües. City tour, Monserrate, La Candelaria, Guatavita, Catedral de Sal y traslado aeropuerto. Bogota private tours & airport transfer.",
+      "Tours privados en Bogotá y sus alrededores con guías bilingües: Monserrate, La Candelaria, Catedral de Sal, Guatavita, Villa de Leyva y traslado aeropuerto.",
     url: "https://bogotourvip.com",
     siteName: "BogotourVip",
     type: "website",
@@ -151,6 +168,17 @@ export default function RootLayout({
               url: "https://bogotourvip.com",
               telephone: "+573108677635",
               priceRange: "$$",
+              description:
+                "Turismo en Bogotá y sus alrededores: tours privados, transporte turístico y traslado aeropuerto con conductores bilingües.",
+              areaServed: [
+                { "@type": "City", name: "Bogotá" },
+                { "@type": "City", name: "Zipaquirá" },
+                { "@type": "City", name: "Guatavita" },
+                { "@type": "City", name: "Tocancipá" },
+                { "@type": "City", name: "Villa de Leyva" },
+                { "@type": "AdministrativeArea", name: "Cundinamarca" },
+                { "@type": "AdministrativeArea", name: "Boyacá" },
+              ],
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "Bogotá",
