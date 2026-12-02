@@ -23,7 +23,7 @@ export function FullImage({ src, alt, sizes, priority, quality = 75, className }
         aria-hidden="true"
         fill
         sizes="64px"
-        quality={40}
+        quality={70}
         className="scale-125 object-cover blur-2xl"
       />
       <Image
