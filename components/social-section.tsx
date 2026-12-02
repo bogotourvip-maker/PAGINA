@@ -55,7 +55,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
 
           {/* Google Reviews */}
           <a
-            href="https://maps.app.goo.gl/5FJWqr7cSnTa4UGG6"
+            href="https://g.page/r/Ceve1MQYCbOzEAE/review"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-blue-500/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20 min-w-[140px] sm:min-w-[160px]"
