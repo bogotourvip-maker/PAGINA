@@ -21,6 +21,79 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "villa-de-leyva-guia-desde-bogota",
+    title: "Villa de Leyva: guía para visitar el pueblo colonial más bonito de Colombia desde Bogotá",
+    excerpt:
+      "Una de las plazas empedradas más grandes de América, casas coloniales blancas, fósiles y paisajes de Boyacá. Todo lo que necesitas para visitar Villa de Leyva desde Bogotá.",
+    category: "Alrededores",
+    heroImage: "/images/blog/villa-de-leyva.png",
+    author: "Equipo BogotourVIP",
+    date: "2026-12-08",
+    displayDate: "8 de diciembre de 2026",
+    readTime: "8 min",
+    content: [
+      {
+        paragraphs: [
+          "Villa de Leyva es uno de los pueblos coloniales mejor conservados de Colombia y una de las escapadas favoritas desde Bogotá. Fundado en 1572 en el departamento de Boyacá, conserva calles empedradas, casas blancas con balcones de madera y una enorme plaza principal rodeada de montañas. Es un destino ideal para pasar un día completo o quedarse una noche y recorrer con calma sus alrededores.",
+        ],
+      },
+      {
+        heading: "Cómo llegar a Villa de Leyva desde Bogotá",
+        paragraphs: [
+          "Villa de Leyva está a unos 170 kilómetros al norte de Bogotá. El trayecto por carretera suele tomar entre tres y cuatro horas, según el tráfico a la salida de la ciudad y la ruta que se elija. En bus normalmente hay que hacer transbordo en Tunja, lo que alarga el viaje.",
+          "Con transporte privado sales directamente desde tu hotel o el Aeropuerto El Dorado, sin transbordos, y puedes hacer paradas en el camino. Es la forma más cómoda de aprovechar el día, sobre todo si quieres combinar varios puntos de interés.",
+        ],
+      },
+      {
+        heading: "La Plaza Mayor y el centro histórico",
+        paragraphs: [
+          "La Plaza Mayor es el corazón del pueblo y una de las plazas empedradas más grandes del continente. A su alrededor están la iglesia parroquial y varias casonas coloniales que hoy funcionan como restaurantes, cafés y tiendas. Es el mejor lugar para empezar el recorrido y tomar fotos, especialmente en la mañana o al atardecer.",
+          "Desde la plaza puedes caminar por las calles del centro histórico, visitar casas museo, el Convento del Santo Ecce Homo en los alrededores y talleres de artesanías en lana, cerámica y tejidos típicos de Boyacá.",
+        ],
+      },
+      {
+        heading: "Qué ver en los alrededores",
+        paragraphs: [
+          "La región de Villa de Leyva fue un antiguo fondo marino, por eso es famosa por sus fósiles. En el Museo El Fósil se exhibe el fósil de un kronosaurio, un reptil marino prehistórico encontrado en la zona. Cerca también está el Parque Arqueológico de Monquirá, conocido como El Infiernito, con monolitos de origen muisca.",
+          "Otros lugares populares son la Casa Terracota, una casa construida casi por completo en barro cocido, los Pozos Azules y los viñedos de la zona. Estos puntos están dispersos, así que tener un vehículo a disposición facilita mucho la visita.",
+        ],
+      },
+      {
+        heading: "Paradas en el camino: Puente de Boyacá y Ráquira",
+        paragraphs: [
+          "En la ruta desde Bogotá se puede parar en el Puente de Boyacá, escenario de la batalla de 1819 que selló la independencia de Colombia. Es una parada corta y cargada de historia.",
+          "Muy cerca de Villa de Leyva está Ráquira, el pueblo de las artesanías, con fachadas de colores y tiendas de cerámica y tejidos. Es un buen complemento si te quedas una noche o si quieres llevar recuerdos auténticos de Boyacá.",
+        ],
+      },
+      {
+        heading: "¿Un día o pasar la noche?",
+        paragraphs: [
+          "Es posible visitar Villa de Leyva en un día desde Bogotá, saliendo temprano y regresando en la noche. Sin embargo, por la distancia, muchos viajeros prefieren quedarse una noche para recorrer los alrededores sin afán y disfrutar del ambiente del pueblo al anochecer.",
+          "Lleva ropa por capas: los días suelen ser soleados y las noches frescas. Usa zapatos cómodos para el empedrado y bloqueador solar. Los fines de semana y festivos hay más visitantes, así que conviene reservar alojamiento y salir temprano.",
+        ],
+      },
+      {
+        heading: "Villa de Leyva con BogotourVIP",
+        paragraphs: [
+          "En BogotourVIP organizamos el tour a Villa de Leyva con transporte privado desde Bogotá, conductor profesional y guía bilingüe en español e inglés. Te recogemos en tu hotel o en el Aeropuerto El Dorado y armamos la ruta a tu medida, con paradas en el Puente de Boyacá, Ráquira o los sitios que más te interesen.",
+          "Podemos planear el viaje en un día o con noche en el pueblo. Escríbenos por WhatsApp y te ayudamos a diseñar tu recorrido por Bogotá y sus alrededores.",
+        ],
+      },
+    ],
+    metaTitle: "Villa de Leyva desde Bogotá | Guía y tour privado con guía bilingüe",
+    metaDescription:
+      "Guía para visitar Villa de Leyva desde Bogotá: cómo llegar, qué ver, Plaza Mayor, fósiles, Ráquira y tour privado con transporte y guía bilingüe.",
+    keywords: [
+      "villa de leyva",
+      "villa de leyva desde bogotá",
+      "tour villa de leyva",
+      "qué hacer en villa de leyva",
+      "cómo llegar a villa de leyva",
+      "pueblos cerca de bogotá",
+      "turismo alrededores de bogotá",
+    ],
+  },
+  {
     slug: "laguna-de-guatavita-guia-desde-bogota",
     title: "Laguna de Guatavita: guía para visitar la laguna de El Dorado desde Bogotá",
     excerpt:
