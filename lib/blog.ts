@@ -21,6 +21,79 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "laguna-de-guatavita-guia-desde-bogota",
+    title: "Laguna de Guatavita: guía para visitar la laguna de El Dorado desde Bogotá",
+    excerpt:
+      "La laguna sagrada de los muiscas, la leyenda de El Dorado y un pueblo blanco junto al embalse de Tominé. Todo lo que necesitas para visitar Guatavita en un día.",
+    category: "Alrededores",
+    heroImage: "/images/blog/laguna-de-guatavita.png",
+    author: "Equipo BogotourVIP",
+    date: "2026-12-08",
+    displayDate: "8 de diciembre de 2026",
+    readTime: "7 min",
+    content: [
+      {
+        paragraphs: [
+          "Pocos lugares cerca de Bogotá tienen tanta historia como la Laguna de Guatavita. Este lago casi perfectamente circular, rodeado de montañas y vegetación de páramo, fue un sitio sagrado para el pueblo muisca y es el origen de una de las leyendas más famosas de América: El Dorado. A poco más de una hora de la capital, Guatavita combina naturaleza, cultura y paisajes andinos en una de las mejores excursiones de un día desde Bogotá.",
+        ],
+      },
+      {
+        heading: "La leyenda de El Dorado",
+        paragraphs: [
+          "Según los relatos de la época, cuando un nuevo cacique asumía el poder, era cubierto de polvo de oro y navegaba en una balsa hasta el centro de la laguna. Allí ofrecía oro y esmeraldas a los dioses mientras su pueblo observaba desde las orillas. Esta ceremonia dio origen al mito de El Dorado, que llevó a exploradores europeos a buscar durante siglos una ciudad hecha de oro.",
+          "La laguna sufrió varios intentos de desagüe para recuperar los tesoros sumergidos, y en la orilla todavía se aprecia la huella de uno de ellos. Hoy es un área protegida y un símbolo de la cultura muisca. Para completar la historia, te recomendamos visitar también el Museo del Oro en Bogotá, donde se exhiben piezas de orfebrería de esta cultura.",
+        ],
+      },
+      {
+        heading: "Cómo llegar a Guatavita desde Bogotá",
+        paragraphs: [
+          "La laguna está al nororiente de Bogotá, en el municipio de Sesquilé, y el trayecto por carretera toma alrededor de una hora y media según el tráfico. Hay buses intermunicipales hacia Guatavita y Sesquilé, pero desde la vía principal todavía quedan varios kilómetros de camino rural hasta la entrada de la reserva.",
+          "Por eso el transporte privado es la opción más práctica: te llevamos directamente hasta la entrada de la laguna, te esperamos durante la caminata y luego seguimos hacia el pueblo de Guatavita o hacia otros destinos de la Sabana.",
+        ],
+      },
+      {
+        heading: "La caminata a la laguna",
+        paragraphs: [
+          "La visita se hace por senderos señalizados, con guías locales que explican la historia muisca y la flora del páramo, como los frailejones y los musgos que regulan el agua de la montaña. El recorrido incluye subidas y escaleras hasta los miradores sobre el cráter, desde donde se ve la laguna completa.",
+          "Para proteger el ecosistema no está permitido bañarse ni entrar al agua. La laguna está a unos 3.000 metros de altura, así que conviene caminar a un ritmo tranquilo, hidratarse bien y tomar descansos durante las subidas.",
+        ],
+      },
+      {
+        heading: "Guatavita pueblo y el embalse de Tominé",
+        paragraphs: [
+          "Después de la laguna, vale la pena visitar el pueblo de Guatavita. El pueblo original quedó bajo las aguas del embalse de Tominé y fue reconstruido en la segunda mitad del siglo XX con un estilo colonial de casas blancas, tejas rojas y calles empedradas.",
+          "Es un lugar tranquilo para caminar, comprar artesanías, almorzar comida típica y disfrutar de las vistas del embalse rodeado de montañas. En Tominé también se practican deportes náuticos como la vela y el kayak.",
+        ],
+      },
+      {
+        heading: "Consejos para tu visita",
+        paragraphs: [
+          "Lleva ropa por capas, chaqueta impermeable y bloqueador solar: en el páramo el clima cambia rápido y el sol es fuerte aunque haga frío. Usa zapatos cómodos con buen agarre, ya que los senderos pueden estar húmedos.",
+          "Llega temprano para evitar la lluvia de la tarde y las filas de los fines de semana. Los horarios, días de apertura y tarifas de la reserva pueden cambiar, así que consulta la información oficial antes de viajar o pregúntanos al reservar.",
+        ],
+      },
+      {
+        heading: "Guatavita con BogotourVIP",
+        paragraphs: [
+          "En BogotourVIP organizamos el tour a la Laguna de Guatavita con transporte privado desde Bogotá, conductor profesional y guía bilingüe en español e inglés. Te recogemos en tu hotel o en el Aeropuerto El Dorado y adaptamos el recorrido a tu ritmo.",
+          "Guatavita combina muy bien con la Catedral de Sal de Zipaquirá en un mismo día, o con un almuerzo en el pueblo frente al embalse de Tominé. Escríbenos por WhatsApp y te ayudamos a planear tu ruta por Bogotá y sus alrededores.",
+        ],
+      },
+    ],
+    metaTitle: "Laguna de Guatavita desde Bogotá | Guía y tour privado a El Dorado",
+    metaDescription:
+      "Guía para visitar la Laguna de Guatavita desde Bogotá: la leyenda de El Dorado, cómo llegar, la caminata, el pueblo y tour privado con guía bilingüe.",
+    keywords: [
+      "laguna de guatavita",
+      "guatavita",
+      "tour laguna de guatavita desde bogotá",
+      "cómo llegar a la laguna de guatavita",
+      "leyenda de el dorado",
+      "embalse de tominé",
+      "turismo alrededores de bogotá",
+    ],
+  },
+  {
     slug: "zipaquira-catedral-de-sal-guia-desde-bogota",
     title: "Zipaquirá y la Catedral de Sal: guía completa para visitarla desde Bogotá",
     excerpt:
