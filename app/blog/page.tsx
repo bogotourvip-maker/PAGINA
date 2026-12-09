@@ -4,6 +4,9 @@ import Image from "next/image"
 import { Calendar, Clock, ArrowRight } from "lucide-react"
 import { ToursNav } from "@/components/tours-nav"
 import { blogPosts } from "@/lib/blog"
+import { getNewsPosts } from "@/lib/news"
+
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: "Blog de viajes | Consejos y destinos en Bogotá y alrededores",
@@ -21,8 +24,12 @@ export const metadata: Metadata = {
   },
 }
 
-export default function BlogPage() {
-  const [featured, ...rest] = blogPosts
+export default async function BlogPage() {
+  const newsPosts = await getNewsPosts()
+  const allPosts = [...newsPosts, ...blogPosts].sort(
+    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
+  )
+  const [featured, ...rest] = allPosts
 
   return (
     <main className="min-h-screen bg-black">

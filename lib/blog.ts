@@ -17,6 +17,11 @@ export interface BlogPost {
   metaTitle: string
   metaDescription: string
   keywords: string[]
+  source?: {
+    title: string
+    name: string | null
+    url: string
+  }
 }
 
 export const blogPosts: BlogPost[] = [

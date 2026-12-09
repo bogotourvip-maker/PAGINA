@@ -6,9 +6,16 @@ import { Calendar, Clock, User, MessageCircle, ArrowRight, ArrowLeft } from "luc
 import { ToursNav } from "@/components/tours-nav"
 import { blogPosts, getPostBySlug } from "@/lib/blog"
 import { WHATSAPP_LINK } from "@/lib/tours"
+import { getNewsPostBySlug } from "@/lib/news"
+
+export const revalidate = 3600
 
 interface BlogPostPageProps {
   params: Promise<{ slug: string }>
+}
+
+async function findPost(slug: string) {
+  return getPostBySlug(slug) ?? (await getNewsPostBySlug(slug))
 }
 
 export function generateStaticParams() {
@@ -17,7 +24,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
   const { slug } = await params
-  const post = getPostBySlug(slug)
+  const post = await findPost(slug)
 
   if (!post) {
     return { title: "Artículo no encontrado" }
@@ -50,7 +57,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { slug } = await params
-  const post = getPostBySlug(slug)
+  const post = await findPost(slug)
 
   if (!post) {
     notFound()
@@ -148,6 +155,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               ))}
             </div>
           ))}
+
+          {post.source && (
+            <aside className="mt-10 border-t border-white/10 pt-6 text-sm text-white/60">
+              <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#d4af37]">Fuente</p>
+              <a
+                href={post.source.url}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="text-white/80 underline decoration-white/30 underline-offset-4 hover:text-white"
+              >
+                {post.source.title}
+              </a>
+              {post.source.name && <span> {"—"} {post.source.name}</span>}
+            </aside>
+          )}
 
           {/* Transport CTA */}
           <div className="mt-12 bg-gradient-to-br from-[#d4af37]/15 to-transparent border border-[#d4af37]/30 rounded-2xl p-6 sm:p-8">
