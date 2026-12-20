@@ -104,7 +104,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
             alt="BogotourVip"
             width={300}
             height={100}
-            className="h-11 w-auto rounded-full object-contain sm:h-12"
+            className="h-10 w-auto rounded-full object-contain sm:h-12"
             priority
             quality={90}
             sizes="160px"
@@ -139,7 +139,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
             <LangToggle current={language} onSelect={setLanguage} />
           </div>
 
-          <div className="relative hidden sm:block" ref={langMenuRef}>
+          <div className="relative" ref={langMenuRef}>
             <button
               type="button"
               onClick={() => setShowLanguageMenu(!showLanguageMenu)}
