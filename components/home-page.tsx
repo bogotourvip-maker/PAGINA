@@ -54,13 +54,10 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
     const browserLang = navigator.language.slice(0, 2).toLowerCase() as keyof typeof translations
     const detected = saved && supported.includes(saved) ? saved : supported.includes(browserLang) ? browserLang : null
     if (!detected) return
-    // English has its own indexable URL, so send English speakers there instead of translating in place.
-    if (detected === "en") {
-      router.replace("/en")
-      return
-    }
+    // English has its own indexable URL; never auto-redirect to it, the visitor uses the ES/EN switch.
+    if (detected === "en") return
     setLanguage(detected)
-  }, [initialLanguage, router])
+  }, [initialLanguage])
 
   const handleSetLanguage = (lang: keyof typeof translations) => {
     rememberLanguage(lang)

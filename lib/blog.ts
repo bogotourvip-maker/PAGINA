@@ -1,6 +1,13 @@
+export interface BlogLink {
+  label: string
+  href: string
+}
+
 export interface BlogSection {
   heading?: string
   paragraphs: string[]
+  subsections?: { heading: string; paragraphs: string[] }[]
+  links?: BlogLink[]
 }
 
 export interface BlogPost {
@@ -11,6 +18,7 @@ export interface BlogPost {
   heroImage: string
   author: string
   date: string
+  updatedDate?: string
   displayDate: string
   readTime: string
   content: BlogSection[]
@@ -394,38 +402,61 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "mejores-excursiones-de-un-dia-desde-bogota",
-    title: "Las mejores excursiones de un día desde Bogotá",
+    title: "Excursiones desde Bogotá: las mejores escapadas de un día",
     excerpt:
-      "La Catedral de Sal, la Laguna de Guatavita, Villa de Leyva y más. Descubre los destinos perfectos para una escapada de un día desde la capital.",
+      "Catedral de Sal de Zipaquirá, Laguna de Guatavita, Villa de Leyva, Parque Jaime Duque y más: guía de las mejores excursiones desde Bogotá, cuánto duran y cómo organizarlas con transporte privado.",
     category: "Alrededores",
     heroImage: "/images/blog/excursiones-un-dia-bogota.png",
     author: "Equipo BogotourVIP",
     date: "2026-01-20",
-    displayDate: "20 de enero de 2026",
-    readTime: "8 min",
+    updatedDate: "2026-12-19",
+    displayDate: "20 de enero de 2026 · actualizado el 19 de diciembre de 2026",
+    readTime: "9 min",
     content: [
       {
         paragraphs: [
-          "Una de las grandes ventajas de Bogotá es su ubicación: en pocas horas puedes pasar de la gran ciudad a pueblos coloniales, lagunas sagradas y maravillas subterráneas. Estas son las mejores excursiones de un día que puedes hacer desde la capital.",
+          "Una de las grandes ventajas de Bogotá es su ubicación: en pocas horas puedes pasar de la gran ciudad a pueblos coloniales, lagunas sagradas y maravillas subterráneas. En esta guía reunimos las mejores excursiones desde Bogotá, con la duración aproximada de cada una y consejos para elegir la que mejor encaja en tu viaje.",
         ],
       },
       {
-        heading: "La Catedral de Sal de Zipaquirá",
+        heading: "Catedral de Sal de Zipaquirá: la excursión más popular",
         paragraphs: [
           "A menos de una hora de Bogotá, la Catedral de Sal es considerada la primera maravilla de Colombia. Se trata de un templo tallado a 180 metros bajo tierra dentro de una mina de sal, con un Vía Crucis iluminado y una nave central que deja sin palabras. El pueblo de Zipaquirá, de arquitectura colonial, complementa perfectamente la visita.",
+          "Nuestro tour a Zipaquirá es de medio día (5-6 horas), así que encaja bien si solo tienes una mañana o una tarde libre.",
+        ],
+        links: [
+          { label: "Tour Catedral de Sal de Zipaquirá", href: "/tours/catedral-de-sal-zipaquira" },
+          { label: "Guía de Zipaquirá", href: "/blog/zipaquira-catedral-de-sal-guia-desde-bogota" },
         ],
       },
       {
-        heading: "La Laguna de Guatavita",
+        heading: "Laguna de Guatavita: naturaleza y la leyenda de El Dorado",
         paragraphs: [
           "Esta laguna sagrada de los Muiscas es el origen de la leyenda de El Dorado. Rodeada de paisajes andinos, se recorre por un sendero ecológico guiado que te lleva hasta su mirador. Es una escapada ideal para conectar con la naturaleza y la historia ancestral de Colombia.",
+          "El tour a la Laguna de Guatavita es de día completo (6-7 horas).",
+        ],
+        links: [
+          { label: "Tour Laguna de Guatavita", href: "/tours/laguna-de-guatavita" },
+          { label: "Guía de Guatavita", href: "/blog/laguna-de-guatavita-guia-desde-bogota" },
         ],
       },
       {
-        heading: "Villa de Leyva",
+        heading: "Villa de Leyva: el pueblo colonial más famoso",
         paragraphs: [
           "Uno de los pueblos más hermosos de Colombia, con una de las plazas empedradas más grandes de América y casas coloniales blancas intactas. Aunque está a unas tres horas de Bogotá, su encanto justifica el viaje. En sus alrededores hay viñedos, fósiles y desiertos que sorprenden a todos.",
+          "Por la distancia, es una excursión de día completo: conviene salir temprano para disfrutar el pueblo sin prisa.",
         ],
+        links: [
+          { label: "Tour Villa de Leyva", href: "/tours/villa-de-leyva" },
+          { label: "Guía de Villa de Leyva", href: "/blog/villa-de-leyva-guia-desde-bogota" },
+        ],
+      },
+      {
+        heading: "Parque Jaime Duque: un plan en familia",
+        paragraphs: [
+          "Si viajas con niños o buscas un plan más relajado, el Parque Jaime Duque combina atracciones, zonas verdes y espacios temáticos. Es una excursión de día completo desde Bogotá.",
+        ],
+        links: [{ label: "Tour Parque Jaime Duque", href: "/tours/parque-jaime-duque" }],
       },
       {
         heading: "Guatavita pueblo y el embalse de Tominé",
@@ -440,16 +471,44 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "¿Qué excursión desde Bogotá elegir?",
+        paragraphs: ["La mejor opción depende del tiempo que tengas y del tipo de experiencia que buscas."],
+        subsections: [
+          {
+            heading: "Si tienes medio día",
+            paragraphs: [
+              "Zipaquirá es la excursión más corta fuera de la ciudad. Si prefieres no salir de Bogotá, puedes combinar Monserrate y La Candelaria.",
+            ],
+          },
+          {
+            heading: "Si tienes un día completo",
+            paragraphs: [
+              "Guatavita y Villa de Leyva son excursiones de día completo. Villa de Leyva queda más lejos, así que es ideal si quieres dedicar el día entero a un solo destino.",
+            ],
+          },
+          {
+            heading: "Si viajas en familia",
+            paragraphs: ["El Parque Jaime Duque es el plan más pensado para niños y grupos familiares."],
+          },
+        ],
+        links: [
+          { label: "Tour Monserrate", href: "/tours/monserrate" },
+          { label: "Tour La Candelaria", href: "/tours/la-candelaria" },
+          { label: "Ver todos los tours", href: "/tours" },
+        ],
+      },
+      {
         heading: "Cómo aprovechar al máximo tu excursión",
         paragraphs: [
           "El principal reto de estas escapadas es el transporte. El transporte público hacia los alrededores es limitado, lento y complica combinar varios destinos en un mismo día. Por eso, la mayoría de viajeros elige un servicio privado.",
           "Con transporte especial y privado partes directamente desde tu hotel, viajas cómodo entre montañas, decides cuánto tiempo pasar en cada lugar y regresas sin depender de horarios. En BogotourVIP organizamos estas excursiones con guías bilingües y conductores expertos en las rutas, para que tu escapada sea segura y sin estrés de principio a fin.",
+          "Escríbenos por WhatsApp con la fecha, el número de personas y el destino que te interesa, y te enviamos una cotización.",
         ],
       },
     ],
-    metaTitle: "Mejores excursiones de un día desde Bogotá | Guía completa",
+    metaTitle: "Excursiones desde Bogotá: mejores escapadas de un día",
     metaDescription:
-      "Las mejores excursiones de un día desde Bogotá: Catedral de Sal de Zipaquirá, Laguna de Guatavita, Villa de Leyva, Suesca y más. Escapadas con transporte privado.",
+      "Excursiones desde Bogotá de un día: Catedral de Sal de Zipaquirá, Laguna de Guatavita, Villa de Leyva y Parque Jaime Duque. Duración, consejos y transporte privado.",
     keywords: [
       "excursiones desde bogotá",
       "que hacer cerca de bogotá",

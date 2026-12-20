@@ -73,7 +73,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     description: post.metaDescription,
     image: `https://bogotourvip.com${post.heroImage}`,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updatedDate ?? post.date,
     author: {
       "@type": "Organization",
       name: post.author,
@@ -153,6 +153,31 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   {paragraph}
                 </p>
               ))}
+              {section.subsections?.map((sub) => (
+                <div key={sub.heading} className="mt-6">
+                  <h3 className="text-lg sm:text-xl font-semibold text-white mb-3 text-balance">{sub.heading}</h3>
+                  {sub.paragraphs.map((paragraph, pIndex) => (
+                    <p key={pIndex} className="text-white/70 text-base sm:text-lg leading-relaxed mb-4 text-pretty">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              ))}
+              {section.links && section.links.length > 0 && (
+                <ul className="mt-2 flex flex-wrap gap-3">
+                  {section.links.map((link) => (
+                    <li key={link.href}>
+                      <Link
+                        href={link.href}
+                        className="inline-flex items-center gap-1.5 rounded-full border border-[#d4af37]/40 px-4 py-2 text-sm font-medium text-[#d4af37] transition-colors hover:bg-[#d4af37]/10"
+                      >
+                        {link.label}
+                        <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           ))}
 

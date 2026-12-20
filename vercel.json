@@ -1,4 +1,8 @@
 {
+  "redirects": [
+    { "source": "/home/", "destination": "/", "permanent": true },
+    { "source": "/home", "destination": "/", "permanent": true }
+  ],
   "crons": [
     {
       "path": "/api/cron/news",

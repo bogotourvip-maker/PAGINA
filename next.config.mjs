@@ -20,6 +20,7 @@ const nextConfig = {
     optimizePackageImports: ["lucide-react"],
   },
   redirects: async () => [
+    { source: "/home", destination: "/", permanent: true },
     { source: "/tours/city-tour-bogota", destination: "/tours/bogota-city-tour-vip", permanent: true },
     { source: "/city-tour", destination: "/tours/bogota-city-tour-vip", permanent: true },
     { source: "/en/tours/city-tour-bogota", destination: "/en/tours/bogota-private-city-tour", permanent: true },
