@@ -26,6 +26,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
   const [nombre, setNombre] = useState("")
   const [telefono, setTelefono] = useState("")
   const [observaciones, setObservaciones] = useState("")
+  const [website, setWebsite] = useState("")
   const [sent, setSent] = useState(false)
   const [sentViaApi, setSentViaApi] = useState(false)
   const [sending, setSending] = useState(false)
@@ -71,7 +72,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
       const res = await fetch("/api/cotizacion", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ fecha, pasajeros, maletas, origen, destino, nombre, telefono, observaciones }),
+        body: JSON.stringify({ fecha, pasajeros, maletas, origen, destino, nombre, telefono, observaciones, website }),
       })
       const data = await res.json()
 
@@ -139,6 +140,18 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6 md:space-y-8">
+            <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+              <label htmlFor="website">Website</label>
+              <input
+                id="website"
+                name="website"
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                value={website}
+                onChange={(e) => setWebsite(e.target.value)}
+              />
+            </div>
             {sent && (
               <div className="space-y-5 sm:space-y-6 animate-fade-in">
                 <div className="bg-gradient-to-br from-gray-900 to-black border-2 border-[#d4af37]/30 rounded-xl sm:rounded-2xl p-6 sm:p-8 text-center">
