@@ -7,7 +7,16 @@ const BOT_PATTERN = /bot|crawl|spider|slurp|lighthouse|facebookexternalhit|whats
 // Languages the Spanish home already translates on the client; everything else gets /en.
 const STAY_ON_ROOT = new Set(["es", "fr", "de", "pt", "it", "zh"])
 
+export const SITE_LANG_HEADER = "x-site-lang"
+
 export function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    const headers = new Headers(request.headers)
+    headers.set(SITE_LANG_HEADER, "en")
+    return NextResponse.next({ request: { headers } })
+  }
+
   const userAgent = request.headers.get("user-agent") ?? ""
   if (BOT_PATTERN.test(userAgent)) return NextResponse.next()
 
@@ -34,5 +43,5 @@ function redirectToEnglish(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/"],
+  matcher: ["/", "/en", "/en/:path*"],
 }

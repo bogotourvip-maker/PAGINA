@@ -185,7 +185,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
                 <div className="bg-gradient-to-br from-gray-900 to-black border-2 border-[#d4af37]/30 rounded-xl sm:rounded-2xl p-5 sm:p-6 md:p-8">
                   <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-5 sm:mb-6 flex items-center gap-2">
                     <Calculator className="w-5 h-5 sm:w-6 sm:h-6 text-[#d4af37]" />
-                    Detalles del Viaje
+                    {t.tripDetails ?? "Detalles del Viaje"}
                   </h3>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 md:gap-6">

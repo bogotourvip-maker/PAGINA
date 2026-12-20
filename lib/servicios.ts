@@ -199,7 +199,7 @@ export const transportServices: TransportService[] = [
   {
     id: "eventos-grupos",
     image: "/images/equipo-vans.jpg",
-    detailHref: "/servicios/traslado-aeropuerto-el-dorado",
+    detailHref: "/servicios/transporte-eventos-y-grupos",
     i18n: {
       es: {
         name: "Transporte para Eventos y Grupos",

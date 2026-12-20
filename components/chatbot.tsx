@@ -31,7 +31,7 @@ const knowledgeBase = {
 **Tours en Bogota:**
 - La Candelaria y Centro Historico (4-5 horas)
 - Monserrate + Zona G (6 horas)
-- Zipaquira y Catedral de Sal (8 horas)
+- Zipaquira y Catedral de Sal (5-6 horas)
 
 **Tours fuera de Bogota:**
 - Villa de Leyva (dia completo)

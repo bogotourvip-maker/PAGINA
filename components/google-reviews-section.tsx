@@ -4,7 +4,8 @@ import Image from "next/image"
 import { Star, ExternalLink } from "lucide-react"
 
 const GOOGLE_PLACE_CID = "10206797686157246925"
-const GOOGLE_REVIEWS_URL = "https://g.page/r/Ceve1MQYCbOzECE/review"
+const GOOGLE_WRITE_REVIEW_URL = "https://g.page/r/Ceve1MQYCbOzECE/review"
+const GOOGLE_READ_REVIEWS_URL = `https://www.google.com/maps?cid=${GOOGLE_PLACE_CID}`
 const GOOGLE_EMBED_URL = `https://maps.google.com/maps?cid=${GOOGLE_PLACE_CID}&output=embed`
 
 const copy = {
@@ -162,7 +163,7 @@ export function SocialProofSection({ translations: t, language }: SocialProofSec
 
             <div className="mt-auto flex flex-wrap gap-3">
               <a
-                href={GOOGLE_REVIEWS_URL}
+                href={GOOGLE_READ_REVIEWS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-neutral-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-700"
@@ -171,7 +172,7 @@ export function SocialProofSection({ translations: t, language }: SocialProofSec
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
               </a>
               <a
-                href={GOOGLE_REVIEWS_URL}
+                href={GOOGLE_WRITE_REVIEW_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-5 py-3 text-sm font-semibold text-neutral-900 transition-colors hover:border-neutral-900"
@@ -185,7 +186,7 @@ export function SocialProofSection({ translations: t, language }: SocialProofSec
             <div className="flex items-center justify-between gap-3">
               <h3 className="text-base font-semibold">{c.googleLabel}</h3>
               <a
-                href={GOOGLE_REVIEWS_URL}
+                href={GOOGLE_READ_REVIEWS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-sm font-medium text-neutral-600 hover:text-neutral-900"

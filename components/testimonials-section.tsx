@@ -44,7 +44,7 @@ export function TestimonialsSection({ translations: t }: TestimonialsSectionProp
       name: "Google Reviews",
       rating: "4.9",
       count: "120+",
-      href: "https://g.page/r/Ceve1MQYCbOzECE/review",
+      href: "https://www.google.com/maps?cid=10206797686157246925",
     },
     {
       logo: "/logos/tripadvisor.svg",

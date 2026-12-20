@@ -105,9 +105,19 @@ const WHATSAPP_LINK =
 
 interface InteractiveDestinationsProps {
   translations: any
+  language?: string
 }
 
-export function InteractiveDestinations({ translations: t }: InteractiveDestinationsProps) {
+const DURATION_EN: Record<string, string> = {
+  "2-3 horas": "2-3 hours",
+  "3-4 horas": "3-4 hours",
+  "4-5 horas": "4-5 hours",
+  "5-6 horas": "5-6 hours",
+  "Día completo": "Full day",
+}
+
+export function InteractiveDestinations({ translations: t, language = "es" }: InteractiveDestinationsProps) {
+  const isEn = language === "en"
   const [selected, setSelected] = useState(destinations[0])
   const [photoIndex, setPhotoIndex] = useState(0)
   const { ref, isVisible } = useScrollAnimation({ threshold: 0.1 })
@@ -240,7 +250,7 @@ export function InteractiveDestinations({ translations: t }: InteractiveDestinat
                 <div className="flex items-center gap-4 text-white/70 text-sm">
                   <span className="flex items-center gap-1">
                     <Clock className="w-3.5 h-3.5" />
-                    {selected.duration}
+                    {isEn ? (DURATION_EN[selected.duration] ?? selected.duration) : selected.duration}
                   </span>
                   <span className="flex items-center gap-1">
                     <MapPin className="w-3.5 h-3.5" />
@@ -300,8 +310,8 @@ export function InteractiveDestinations({ translations: t }: InteractiveDestinat
             variant="outline"
             className="border-[#d4af37]/40 text-[#d4af37] hover:bg-[#d4af37]/10 font-semibold px-8 py-3 h-auto bg-transparent"
           >
-            <Link href="/servicios">
-              Ver todos los tours
+            <Link href={isEn ? "/en/tours" : "/servicios"}>
+              {isEn ? "See all tours" : "Ver todos los tours"}
               <ChevronRight className="w-4 h-4 ml-1" />
             </Link>
           </Button>

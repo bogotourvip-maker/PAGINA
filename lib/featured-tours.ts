@@ -58,14 +58,18 @@ export const FEATURED_TOURS: FeaturedTour[] = [
 export const EXTRA_SERVICES = [
   {
     href: "/servicios/traslado-aeropuerto-el-dorado",
+    enHref: "/en/tours/el-dorado-airport-transfer",
     name: { es: "Traslado Aeropuerto El Dorado", en: "El Dorado Airport Transfer" },
   },
   {
     href: "/servicios/layover-tour-bogota",
-    name: { es: "Layover Tour Bogotá Express", en: "Bogotá Layover Express Tour" },
+    enHref: "/en/tours/bogota-private-city-tour",
+    name: { es: "Layover Tour Bogotá Express", en: "Bogotá Private City Tour" },
   },
-  { href: "/servicios", name: { es: "Todos los servicios", en: "All services" } },
+  { href: "/servicios", enHref: "/en/tours", name: { es: "Todos los servicios", en: "All tours & services" } },
 ]
+
+export const SERVICES_INDEX_HREF: Record<SiteLang, string> = { es: "/servicios", en: "/en/tours" }
 
 export function toSiteLang(language: string): SiteLang {
   return language === "es" ? "es" : "en"

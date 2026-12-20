@@ -39,7 +39,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "¿Cuánto dura el tour a la Catedral de Sal de Zipaquirá?",
-        a: "El tour a la Catedral de Sal de Zipaquirá dura aproximadamente 8 horas ida y vuelta desde Bogotá, incluyendo el transporte y tiempo libre en el centro histórico de Zipaquirá.",
+        a: "El tour a la Catedral de Sal de Zipaquirá dura entre 5 y 6 horas ida y vuelta desde Bogotá, incluyendo el transporte y tiempo libre en el centro histórico de Zipaquirá.",
       },
       {
         q: "¿Qué hacer en Bogotá en un día?",
@@ -82,7 +82,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "How long is the Salt Cathedral of Zipaquirá tour?",
-        a: "The Salt Cathedral of Zipaquirá tour lasts around 8 hours round trip from Bogotá, including transport and free time in Zipaquirá's historic center.",
+        a: "The Salt Cathedral of Zipaquirá tour lasts around 5-6 hours round trip from Bogotá, including transport and free time in Zipaquirá's historic center.",
       },
       {
         q: "What are the best things to do in Bogotá in one day?",
@@ -187,7 +187,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "Quanto dura o tour à Catedral de Sal de Zipaquirá?",
-        a: "O tour à Catedral de Sal de Zipaquirá dura cerca de 8 horas ida e volta desde Bogotá, incluindo transporte, entrada à catedral e tempo livre no centro histórico de Zipaquirá.",
+        a: "O tour à Catedral de Sal de Zipaquirá dura cerca de 5 a 6 horas ida e volta desde Bogotá, incluindo transporte, entrada à catedral e tempo livre no centro histórico de Zipaquirá.",
       },
       {
         q: "Os tours estão disponíveis em inglês e outros idiomas?",

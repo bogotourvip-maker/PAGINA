@@ -8,6 +8,7 @@ import { LangToggle, rememberLanguage } from "@/components/lang-toggle"
 import {
   EXTRA_SERVICES,
   FEATURED_TOURS,
+  SERVICES_INDEX_HREF,
   SITE_WHATSAPP_LINK,
   toSiteLang,
   tourLink,
@@ -118,7 +119,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
             </a>
           </li>
           <li>
-            <a href="/servicios" className={linkClass}>
+            <a href={SERVICES_INDEX_HREF[lang]} className={linkClass}>
               {t.services}
             </a>
           </li>
@@ -244,7 +245,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
           {EXTRA_SERVICES.slice(0, 2).map((service) => (
             <li key={service.href} className="hidden 2xl:block">
               <Link
-                href={service.href}
+                href={lang === "en" ? service.enHref : service.href}
                 className={`flex whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors ${
                   solid
                     ? "text-foreground/70 hover:bg-foreground/5 hover:text-foreground"
@@ -305,8 +306,11 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
             <ul className="flex flex-col">
               {[
                 { href: "#inicio", label: copy.home },
-                { href: "/servicios", label: t.services },
-                ...EXTRA_SERVICES.slice(0, 2).map((s) => ({ href: s.href, label: s.name[lang] })),
+                { href: SERVICES_INDEX_HREF[lang], label: t.services },
+                ...EXTRA_SERVICES.slice(0, 2).map((s) => ({
+                  href: lang === "en" ? s.enHref : s.href,
+                  label: s.name[lang],
+                })),
                 { href: "/blog", label: "Blog" },
                 { href: "#contacto", label: t.contact },
               ].map((item) => (

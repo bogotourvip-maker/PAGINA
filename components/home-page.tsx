@@ -146,7 +146,7 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
 
       {/* Interactive Destinations Map (incluye guias + destinos) */}
       <Reveal>
-        <InteractiveDestinations translations={t} />
+        <InteractiveDestinations translations={t} language={language} />
       </Reveal>
 
       {/* Editorial content about Bogota tourism */}
@@ -192,7 +192,7 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
         <SocialSection translations={t} />
       </Reveal>
 
-      <Footer />
+      <Footer language={language} />
 
       {showChatbot && <Chatbot />}
 

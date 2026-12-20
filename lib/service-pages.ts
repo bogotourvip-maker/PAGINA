@@ -209,46 +209,27 @@ const servicePageData: ServicePage[] = [
     heroImage: "/images/servicio-aeropuerto.jpg",
     intro: [
       ...tourIntro("traslado-aeropuerto").slice(0, 1),
-      eventos.description,
-      "Ya sea que llegues solo a El Dorado o que necesites mover a cien invitados de una boda, coordinamos el vehículo correcto, el horario y la ruta para que nadie espere.",
+      "Monitoreamos tu vuelo en tiempo real: si se adelanta o se retrasa, el conductor ajusta la hora de recogida sin costo. Te espera en la zona de llegadas con un letrero con tu nombre y te lleva directo a tu hotel, o te recoge en el hotel para llevarte a tiempo a tu vuelo.",
     ],
     facts: [
       { label: "Disponibilidad", value: "24/7" },
       { label: "Cobertura", value: "Bogotá y alrededores" },
       { label: "Vehículos", value: "Sedán, SUV y vans" },
     ],
-    offerings: [
-      offeringFromTour("traslado-aeropuerto"),
-      {
-        name: eventos.name,
-        description: eventos.description,
-        image: "/images/flota-vans-blancas.jpg",
-        duration: "Según el evento",
-        features: eventos.features,
-      },
-    ],
+    offerings: [offeringFromTour("traslado-aeropuerto")],
     includes: [
+      "Conductor profesional (no es un guía turístico)",
       "Recepción con tu nombre en llegadas",
       "Monitoreo de vuelos en tiempo real",
-      "Conductores dedicados al evento",
-      "Tarifa fija acordada antes del viaje",
+      "Ayuda con el equipaje",
+      "Tarifa fija acordada antes del viaje (peajes y parqueadero incluidos)",
     ],
     gallery: [
       { src: "/images/suv-hotel-w.jpg", alt: "SUV privada frente al hotel" },
       { src: "/images/flota-mercedes-vans.jpg", alt: "Flota de vans Mercedes-Benz de BogotourVIP" },
-      { src: "/images/servicio-eventos.jpg", alt: "Transporte para eventos y grupos" },
+      { src: "/images/aeropuerto-nuevo.avif", alt: "Terminal del Aeropuerto El Dorado de Bogotá" },
     ],
-    faq: [
-      ...tourFaq("traslado-aeropuerto", 2),
-      {
-        q: "¿Cuántas personas pueden transportar para un evento?",
-        a: "Desde un pasajero hasta grupos grandes. Combinamos sedanes, SUVs, vans y buses según el número de invitados, y coordinamos varios viajes si el evento lo necesita.",
-      },
-      {
-        q: "¿Con cuánta anticipación debo reservar el transporte para un evento?",
-        a: "Recomendamos reservar con al menos una semana de anticipación para bodas, congresos y grupos grandes. Para traslados al aeropuerto basta con unas horas.",
-      },
-    ],
+    faq: tourFaq("traslado-aeropuerto", 4),
     bookingName: "Traslado Aeropuerto El Dorado",
     enHref: "/en/tours/el-dorado-airport-transfer",
     metaTitle: "Traslado Aeropuerto El Dorado Bogotá | Transportes VIP 24/7",
@@ -260,6 +241,67 @@ const servicePageData: ServicePage[] = [
       "traslado aeropuerto bogotá precio",
       "transporte aeropuerto bogotá hotel",
       "transporte para eventos bogotá",
+    ],
+  },
+  {
+    slug: "transporte-eventos-y-grupos",
+    eyebrow: "Servicio · Eventos y grupos",
+    title: "Transporte para Eventos y Grupos en Bogotá",
+    tagline: "Bodas, congresos, convenciones y viajes de grupo con flota privada y conductores dedicados",
+    heroImage: "/images/equipo-vans.jpg",
+    intro: [
+      eventos.description,
+      "Desde una boda con cien invitados hasta un congreso con varios hoteles, armamos la logística completa: número de vehículos, horarios escalonados, puntos de recogida y un coordinador de contacto durante todo el evento.",
+    ],
+    facts: [
+      { label: "Capacidad", value: "Desde 1 hasta grupos grandes" },
+      { label: "Vehículos", value: "SUV, vans y buses" },
+      { label: "Reserva", value: "Ideal con 1 semana" },
+    ],
+    offerings: [
+      {
+        name: eventos.name,
+        description: eventos.description,
+        image: "/images/flota-vans-blancas.jpg",
+        duration: "Según el evento",
+        features: eventos.features,
+      },
+    ],
+    includes: [
+      "Conductores dedicados al evento",
+      "Coordinación de horarios y rutas",
+      "Vehículos según el número de invitados",
+      "Tarifa fija acordada antes del evento",
+    ],
+    gallery: [
+      { src: "/images/servicio-eventos.jpg", alt: "Transporte para eventos y grupos" },
+      { src: "/images/flota-mercedes-vans.jpg", alt: "Flota de vans Mercedes-Benz de BogotourVIP" },
+      { src: "/images/equipo-vans.jpg", alt: "Equipo de conductores de BogotourVIP junto a las vans" },
+    ],
+    faq: [
+      {
+        q: "¿Cuántas personas pueden transportar para un evento?",
+        a: "Desde un pasajero hasta grupos grandes. Combinamos SUVs, vans y buses según el número de invitados, y coordinamos varios viajes si el evento lo necesita.",
+      },
+      {
+        q: "¿Con cuánta anticipación debo reservar el transporte para un evento?",
+        a: "Recomendamos reservar con al menos una semana de anticipación para bodas, congresos y grupos grandes, sobre todo en temporada alta.",
+      },
+      {
+        q: "¿Cuál es el precio del transporte para eventos y grupos?",
+        a: "Depende del número de vehículos, las horas de servicio y los recorridos. Escríbenos por WhatsApp con la fecha, el número de invitados y los puntos de recogida, y te enviamos una cotización con tarifa fija.",
+      },
+    ],
+    bookingName: "Transporte para Eventos y Grupos",
+    enHref: "/en",
+    metaTitle: "Transporte para Eventos y Grupos en Bogotá | Bodas y congresos",
+    metaDescription:
+      "Transporte privado para bodas, congresos, convenciones y grupos en Bogotá. SUVs, vans y buses con conductores dedicados y tarifa fija. Cotiza por WhatsApp.",
+    keywords: [
+      "transporte para eventos bogotá",
+      "transporte para bodas bogotá",
+      "transporte para grupos bogotá",
+      "alquiler de vans con conductor bogotá",
     ],
   },
   {

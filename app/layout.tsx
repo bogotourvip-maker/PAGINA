@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Playfair_Display } from "next/font/google"
 import Script from "next/script"
+import { headers } from "next/headers"
 import "./globals.css"
 
 const _geist = Geist({
@@ -141,13 +142,14 @@ export const metadata: Metadata = {
   },
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const lang = (await headers()).get("x-site-lang") === "en" ? "en" : "es"
   return (
-    <html lang="es" className="bg-background">
+    <html lang={lang} className="bg-background">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
