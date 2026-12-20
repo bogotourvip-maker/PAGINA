@@ -1,6 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Geist, Playfair_Display } from "next/font/google"
+import { Geist } from "next/font/google"
+import localFont from "next/font/local"
 import Script from "next/script"
 import { headers } from "next/headers"
 import "./globals.css"
@@ -10,11 +11,15 @@ const _geist = Geist({
   display: "swap",
   preload: true,
 })
-const _playfair = Playfair_Display({
-  subsets: ["latin"],
+// Self-hosted: Google's current Playfair Display response breaks the Turbopack build in Next 16.0.10.
+const _playfair = localFont({
+  src: [
+    { path: "./fonts/playfair-display-600.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/playfair-display-700.woff2", weight: "700", style: "normal" },
+  ],
   display: "swap",
   preload: false,
-  weight: ["600", "700"],
+  fallback: ["Georgia", "serif"],
 })
 
 export const metadata: Metadata = {
