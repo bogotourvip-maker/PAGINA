@@ -135,7 +135,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
         </ul>
 
         <div className="flex items-center gap-1.5 sm:gap-2">
-          <div className={`hidden rounded-full transition-colors sm:block ${solid ? "bg-ink" : ""}`}>
+          <div className={`block rounded-full transition-colors ${solid ? "bg-ink" : ""}`}>
             <LangToggle current={language} onSelect={setLanguage} />
           </div>
 
@@ -205,7 +205,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
 
           <button
             type="button"
-            className={`flex h-10 items-center gap-2 rounded-full px-4 text-sm font-semibold lg:hidden ${
+            className={`flex h-10 items-center gap-2 rounded-full px-3 text-sm font-semibold sm:px-4 lg:hidden ${
               solid ? "bg-ink text-ink-foreground" : "bg-ink-foreground text-ink"
             }`}
             onClick={() => setMobileMenuOpen(true)}
@@ -213,7 +213,7 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
             aria-expanded={mobileMenuOpen}
           >
             <Menu className="h-5 w-5" />
-            <span>{copy.menu}</span>
+            <span className="hidden min-[400px]:inline">{copy.menu}</span>
           </button>
         </div>
       </nav>
