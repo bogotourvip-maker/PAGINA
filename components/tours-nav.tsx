@@ -63,8 +63,8 @@ export function ToursNav({
           <Image
             src="/logo-bogotourvip.jpg"
             alt="BogotourVip"
-            width={300}
-            height={100}
+            width={637}
+            height={728}
             className="h-12 md:h-16 w-auto object-contain"
             priority
             sizes="200px"

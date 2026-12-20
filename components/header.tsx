@@ -102,8 +102,8 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
           <Image
             src="/logo-bogotourvip.jpg"
             alt="BogotourVip"
-            width={300}
-            height={100}
+            width={637}
+            height={728}
             className="h-10 w-auto rounded-full object-contain sm:h-12"
             priority
             quality={90}
@@ -266,7 +266,8 @@ export function Header({ translations: t, language, setLanguage, scrollToCotizac
           className="animate-fade-in fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-ink text-ink-foreground lg:hidden"
         >
           <div className="flex items-center justify-between px-5 py-4">
-            <Image src="/logo-bogotourvip.jpg" alt="BogotourVip" width={300} height={100} className="h-11 w-auto rounded-full" />
+            <Image src="/logo-bogotourvip.jpg" alt="BogotourVip" width={637}
+            height={728} className="h-11 w-auto rounded-full" />
             <button
               type="button"
               onClick={() => setMobileMenuOpen(false)}

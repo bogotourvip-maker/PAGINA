@@ -61,7 +61,7 @@ export function Footer() {
               <Image
                 src="/logo-bogotourvip.jpg"
                 alt="BogotourVIP"
-                width={48}
+                width={42}
                 height={48}
                 className="rounded-lg"
                 quality={80}

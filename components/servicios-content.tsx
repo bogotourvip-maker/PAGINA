@@ -142,8 +142,8 @@ export function ServiciosContent({ children }: { children?: React.ReactNode }) {
             <Image
               src="/logo-bogotourvip.jpg"
               alt="BogotourVip"
-              width={160}
-              height={53}
+              width={637}
+              height={728}
               className="h-10 w-auto object-contain"
               priority
             />
