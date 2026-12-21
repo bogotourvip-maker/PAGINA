@@ -133,12 +133,12 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
 
       {/* Use ServicesSection component */}
       <Reveal>
-        <ServicesSection translations={t} scrollToCotizacion={scrollToCotizacion} />
+        <ServicesSection translations={t} scrollToCotizacion={scrollToCotizacion} language={language} />
       </Reveal>
 
       {/* Fleet Section */}
       <Reveal>
-        <FleetSection translations={t} />
+        <FleetSection translations={t} language={language} />
       </Reveal>
 
       {/* Interactive Destinations Map (incluye guias + destinos) */}
@@ -158,7 +158,7 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
 
       {/* Use GallerySection component */}
       <Reveal>
-        <GallerySection translations={t} />
+        <GallerySection translations={t} language={language} />
       </Reveal>
 
       {/* Add GoogleReviewsWidget */}

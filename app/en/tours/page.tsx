@@ -33,9 +33,23 @@ export const metadata: Metadata = {
   },
 }
 
+const toursJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Bogotá Tours & Day Trips",
+  inLanguage: "en",
+  itemListElement: tourList.map((tour, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: getLocalizedTour(tour, "en").name,
+    url: `https://bogotourvip.com${enTourHref(tour.slug)}`,
+  })),
+}
+
 export default function ToursPageEn() {
   return (
     <main className="min-h-screen bg-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toursJsonLd) }} />
       <ToursNav lang="en" esHref="/tours" enHref="/en/tours" />
 
       {/* Hero */}

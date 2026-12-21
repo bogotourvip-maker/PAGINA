@@ -6,6 +6,7 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 interface FleetSectionProps {
   translations: any
+  language?: string
 }
 
 type FleetPhoto = {
@@ -43,9 +44,9 @@ function FleetPhotoCard({ photo, priority = false }: { photo: FleetPhoto; priori
   )
 }
 
-export function FleetSection({ translations: t }: FleetSectionProps) {
+export function FleetSection({ translations: t, language }: FleetSectionProps) {
   const { ref, isVisible } = useScrollAnimation()
-  const isEn = t.fleetEyebrow?.toLowerCase().includes("fleet")
+  const isEn = language ? language === "en" : t.fleetEyebrow?.toLowerCase().includes("fleet")
 
   const fleetFeatures = [
     { icon: Shield, text: t.fleetFeatInsurance },

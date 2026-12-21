@@ -7,12 +7,14 @@ import { MapPin, Briefcase, Plane, Calendar, ArrowUpRight } from "lucide-react"
 interface ServicesSectionProps {
   translations: any
   scrollToCotizacion: () => void
+  language?: string
 }
 
 const WHATSAPP_NUMBER = "573108677635"
 
-export function ServicesSection({ translations }: ServicesSectionProps) {
+export function ServicesSection({ translations, language }: ServicesSectionProps) {
   const [active, setActive] = useState(0)
+  const isEn = language === "en"
 
   const quoteLink = (message: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
 
@@ -52,13 +54,20 @@ export function ServicesSection({ translations }: ServicesSectionProps) {
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-5 sm:px-8 lg:gap-14">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="flex flex-col gap-4">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Servicios</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">
+              {isEn ? "Services" : "Servicios"}
+            </p>
             <h2 className="font-playfair text-4xl font-bold leading-[1.05] text-balance text-foreground sm:text-5xl lg:text-6xl">
-              Todo lo que necesitas <span className="italic text-muted-foreground">para explorar Colombia.</span>
+              {isEn ? "Private tours and transport " : "Todo lo que necesitas "}
+              <span className="italic text-muted-foreground">
+                {isEn ? "in Bogotá and beyond." : "para explorar Colombia."}
+              </span>
             </h2>
           </div>
           <p className="max-w-sm text-base leading-relaxed text-muted-foreground">
-            {"Pasa el cursor o toca cada servicio para conocerlo y cotízalo directo por WhatsApp."}
+            {isEn
+              ? "Hover or tap each service to learn more and get a quote directly on WhatsApp."
+              : "Pasa el cursor o toca cada servicio para conocerlo y cotízalo directo por WhatsApp."}
           </p>
         </div>
 

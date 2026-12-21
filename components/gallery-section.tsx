@@ -7,6 +7,60 @@ import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 interface GallerySectionProps {
   translations: any
+  language?: string
+}
+
+const enAlts: Record<string, string> = {
+  "/images/74e8e8e3-falcao.jpg": "BogotourVIP with footballer Radamel Falcao García",
+  "/images/img-3590.jpeg": "Couple enjoying the panoramic view of Bogotá",
+  "/images/suv-hotel-w.jpg": "Private SUV at the W Hotel Bogotá",
+  "/images/img-0743.jpeg": "Group tour in La Candelaria",
+  "/images/img-0705.jpeg": "Happy travelers at Monserrate with the BOGOTÁ sign",
+  "/images/monserrate-luna-atardecer.jpg": "Moon over the Monserrate basilica at sunset",
+  "/images/bogota-skyline-panorama.webp": "Panoramic view of the Bogotá skyline",
+  "/images/villa-de-leyva.png": "Villa de Leyva, colonial town in Boyacá",
+  "/images/plaza-bolivar-catedral.jpg": "Primatial Cathedral on Bolívar Square",
+  "/images/la-candelaria-grafitis.jpg": "Street art in La Candelaria",
+  "/images/guatavita.jpg": "Guatavita Lake, birthplace of the El Dorado legend",
+  "/images/guatavita-casa-al-reves-guia.jpg": "BogotourVIP guide at the Upside-Down House in Guatavita",
+  "/images/jaime-duque-taj-mahal.jpg": "Taj Mahal replica at Jaime Duque Park",
+  "/images/jaime-duque-selfie-familia.jpg": "Family at Jaime Duque Park",
+  "/images/bogota-casa-azul-ecomoda.jpg": "Travelers in front of a blue house in Bogotá",
+  "/images/guatavita-amigos-laguna.jpg": "Friends at the Guatavita reservoir",
+  "/images/flota-mercedes-vans.jpg": "BogotourVIP fleet of Mercedes-Benz vans",
+  "/images/casa-terracota-villa-leyva.jpg": "Terracotta House in Villa de Leyva",
+  "/images/pozos-azules-villa-leyva.jpg": "Blue Pools of Villa de Leyva",
+  "/images/villa-leyva-plaza-mayor.jpg": "Main square of Villa de Leyva",
+  "/images/monserrate-iglesia-dia.jpg": "Monserrate church by day",
+  "/images/monserrate-jardines.jpg": "Gardens of the Monserrate sanctuary",
+  "/images/candelaria-calle-colonial.jpg": "Colonial street in La Candelaria",
+  "/images/calle-embudo-sombrillas.jpg": "Colorful umbrellas on Calle del Embudo",
+  "/images/plaza-bolivar-tours-family.jpg": "Family on tour at Bolívar Square",
+  "/images/plaza-bolivar-monserrate.jpg": "Bolívar Square with Monserrate in the background",
+  "/images/imagen-20jpeg-286-29.jpeg": "Panoramic view of Bogotá",
+  "/images/servicio-aeropuerto.jpg": "El Dorado airport transfer",
+  "/images/transporte-ejecutivo.jpg": "Executive transport in Bogotá",
+  "/images/equipo-vans.jpg": "Vans for events and groups",
+  "/images/8d733a9d-0c91-4e65-b62a-118412f8c3a3.jpg": "Coffee farm tour",
+  "/images/6f2a0d50-restaurante.jpg": "Food experience",
+  "/images/img-1156.jpeg": "BogotourVIP travelers on tour",
+  "/images/img-4349.jpeg": "Sightseeing tour with BogotourVIP",
+  "/images/tour-mirador-selfie.jpg": "Selfie at a viewpoint during the tour",
+  "/images/b40cb6a4-ebad-4053-ae7c-3210440d4d62.jpg": "Travelers enjoying their trip in Colombia",
+  "/images/63fd712b-4261-4496-8c09-111196a0ec78.jpg": "Tour moments with BogotourVIP",
+  "/images/sitio-monserrate.png": "Monserrate hill",
+  "/images/catedral-sal-nave-lampara.jpg": "Salt Cathedral nave with chandelier",
+  "/images/catedral-sal-cruz-dorada.jpg": "Cross carved in salt lit in gold",
+  "/images/catedral-sal-angel.jpg": "Angel with trumpet in the Salt Cathedral",
+  "/images/catedral-sal-cruz-azul.jpg": "Salt cross lit in blue",
+  "/images/catedral-sal-cruz-morada.jpg": "Salt cross with purple light",
+  "/images/catedral-sal-pareja-cruz.jpg": "Travelers in front of a cross in the Salt Cathedral",
+  "/images/sitio-zipaquira-centro.png": "Historic center of Zipaquirá",
+  "/images/sitio-pueblo-guatavita.png": "Town of Guatavita",
+  "/images/sitio-museo-del-oro.png": "Gold Museum in Bogotá",
+  "/images/sitio-chorro-quevedo.png": "Chorro de Quevedo in La Candelaria",
+  "/images/la-candelaria-colorful.png": "Colorful houses in La Candelaria",
+  "/images/bogota-skyline.jpg": "Bogotá skyline",
 }
 
 const INITIAL_COUNT = 12
@@ -66,12 +120,13 @@ const galleryImages = [
   { src: "/images/bogota-skyline.jpg", alt: "Skyline de Bogota" },
 ]
 
-export function GallerySection({ translations: t }: GallerySectionProps) {
+export function GallerySection({ translations: t, language }: GallerySectionProps) {
   const { ref: sectionRef, isVisible } = useScrollAnimation({ threshold: 0.08 })
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
   const [showAll, setShowAll] = useState(false)
+  const isEn = language === "en"
 
-  const images = galleryImages
+  const images = isEn ? galleryImages.map((img) => ({ ...img, alt: enAlts[img.src] ?? img.alt })) : galleryImages
   const visibleImages = showAll ? images : images.slice(0, INITIAL_COUNT)
 
   const openLightbox = useCallback((index: number) => {
@@ -115,14 +170,17 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
           >
             <div>
               <p className="text-[#d4af37] text-xs sm:text-sm font-medium uppercase tracking-[0.2em] mb-4">
-                GALERIA
+                {isEn ? "GALLERY" : "GALERIA"}
               </p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.1] text-balance">
-                Momentos inolvidables<br />
-                <span className="text-white/60">con nuestros clientes.</span>
+                {isEn ? "Unforgettable moments" : "Momentos inolvidables"}
+                <br />
+                <span className="text-white/60">{isEn ? "with our travelers." : "con nuestros clientes."}</span>
               </h2>
             </div>
-            <p className="text-white/60 text-sm">{images.length} fotos</p>
+            <p className="text-white/60 text-sm">
+              {images.length} {isEn ? "photos" : "fotos"}
+            </p>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 auto-rows-[160px] sm:auto-rows-[200px] md:auto-rows-[220px] grid-flow-dense">
@@ -135,7 +193,7 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
                   key={image.src}
                   className={`${span} relative overflow-hidden rounded-xl border border-white/10 group cursor-pointer hover:border-white/20 transition-colors duration-300 text-left`}
                   onClick={() => openLightbox(index)}
-                  aria-label={`Ver ${image.alt} en pantalla completa`}
+                  aria-label={isEn ? `View ${image.alt} full screen` : `Ver ${image.alt} en pantalla completa`}
                 >
                   <Image
                     src={image.src}
@@ -163,7 +221,13 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
                 className="px-6 py-3 rounded-full border border-[#d4af37] text-[#d4af37] text-sm font-medium hover:bg-[#d4af37] hover:text-black transition-colors"
                 aria-expanded={showAll}
               >
-                {showAll ? "Ver menos" : `Ver todas las fotos (${images.length})`}
+                {showAll
+                  ? isEn
+                    ? "Show less"
+                    : "Ver menos"
+                  : isEn
+                    ? `View all photos (${images.length})`
+                    : `Ver todas las fotos (${images.length})`}
               </button>
             </div>
           )}
@@ -176,12 +240,12 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
           onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
-          aria-label="Galeria de imagenes"
+          aria-label={isEn ? "Image gallery" : "Galeria de imagenes"}
         >
           <button
             onClick={closeLightbox}
             className="absolute top-4 right-4 sm:top-6 sm:right-6 z-10 p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
-            aria-label="Cerrar"
+            aria-label={isEn ? "Close" : "Cerrar"}
           >
             <X className="w-6 h-6 sm:w-7 sm:h-7" />
           </button>
@@ -189,7 +253,7 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
           <button
             onClick={(e) => { e.stopPropagation(); goPrev() }}
             className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-10 p-2.5 sm:p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors backdrop-blur-sm"
-            aria-label="Imagen anterior"
+            aria-label={isEn ? "Previous image" : "Imagen anterior"}
           >
             <ChevronLeft className="w-5 h-5 sm:w-7 sm:h-7" />
           </button>
@@ -197,7 +261,7 @@ export function GallerySection({ translations: t }: GallerySectionProps) {
           <button
             onClick={(e) => { e.stopPropagation(); goNext() }}
             className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-10 p-2.5 sm:p-3 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors backdrop-blur-sm"
-            aria-label="Siguiente imagen"
+            aria-label={isEn ? "Next image" : "Siguiente imagen"}
           >
             <ChevronRight className="w-5 h-5 sm:w-7 sm:h-7" />
           </button>

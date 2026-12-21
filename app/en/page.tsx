@@ -39,6 +39,31 @@ export const metadata: Metadata = {
   },
 }
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "@id": "https://bogotourvip.com/en#travelagency",
+  name: "BogotourVip",
+  url: "https://bogotourvip.com/en",
+  image: "https://bogotourvip.com/logo.png",
+  telephone: "+573108677635",
+  inLanguage: "en",
+  description:
+    "Private tours in Bogotá and day trips to Zipaquirá, Guatavita and Villa de Leyva, with private transport and El Dorado airport transfers.",
+  areaServed: [
+    { "@type": "City", name: "Bogotá" },
+    { "@type": "City", name: "Zipaquirá" },
+    { "@type": "City", name: "Guatavita" },
+    { "@type": "City", name: "Villa de Leyva" },
+  ],
+  knowsLanguage: ["es", "en"],
+}
+
 export default function EnglishHomePage() {
-  return <HomePage initialLanguage="en" />
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <HomePage initialLanguage="en" />
+    </>
+  )
 }
