@@ -5,7 +5,6 @@ import { useState, useEffect } from "react"
 import dynamic from "next/dynamic"
 import { useRouter } from "next/navigation"
 import { rememberLanguage } from "@/components/lang-toggle"
-import { MessageCircle } from "lucide-react"
 import { translations } from "@/lib/translations"
 import { Header } from "@/components/header"
 import { HeroSection } from "@/components/hero-section"
@@ -192,16 +191,6 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
       <Footer language={language} />
 
       {showChatbot && <Chatbot />}
-
-      <a
-        href={WHATSAPP_LINK}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 md:bottom-8 md:right-8 z-50 bg-green-500 hover:bg-green-600 text-white p-3 sm:p-3.5 md:p-4 rounded-full shadow-2xl transition-colors duration-300 transform hover:scale-110 active:scale-95 animate-whatsapp-pulse"
-        aria-label="Contactar por WhatsApp"
-      >
-        <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7" />
-      </a>
     </div>
   )
 }

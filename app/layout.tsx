@@ -5,6 +5,7 @@ import localFont from "next/font/local"
 import Script from "next/script"
 import { headers } from "next/headers"
 import { SOCIAL_PROFILE_URLS } from "@/lib/social-links"
+import { WhatsAppButton } from "@/components/whatsapp-button"
 import "./globals.css"
 
 const _geist = Geist({
@@ -313,6 +314,7 @@ export default async function RootLayout({
         style={{ "--playfair": _playfair.style.fontFamily } as React.CSSProperties}
       >
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   )
