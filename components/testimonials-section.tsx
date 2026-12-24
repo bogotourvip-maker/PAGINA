@@ -4,6 +4,7 @@ import { Star, Shield } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
 import Image from "next/image"
 import { useScrollAnimation } from "@/hooks/use-scroll-animation"
+import { SOCIAL_LINKS } from "@/lib/social-links"
 
 interface TestimonialsSectionProps {
   translations: any
@@ -51,7 +52,7 @@ export function TestimonialsSection({ translations: t }: TestimonialsSectionProp
       name: "Tripadvisor",
       rating: "4.8",
       count: "85+",
-      href: "https://www.tripadvisor.co/Attraction_Review-g294074-d25572583-Reviews-BogotourVIP-Bogota.html",
+      href: SOCIAL_LINKS.tripadvisor.url,
     },
   ]
 

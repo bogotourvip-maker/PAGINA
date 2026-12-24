@@ -1,6 +1,7 @@
 "use client"
 
-import { Instagram, Star, MapPin } from "lucide-react"
+import { Instagram, Facebook, Star, MapPin } from "lucide-react"
+import { SOCIAL_LINKS } from "@/lib/social-links"
 import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 interface SocialSectionProps {
@@ -25,7 +26,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
         <div className={`flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-8 ${isVisible ? "stagger-children" : ""}`}>
           {/* Instagram */}
           <a
-            href="https://www.instagram.com/bogotour_vip"
+            href={SOCIAL_LINKS.instagram.url}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-pink-500/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-pink-500/20 min-w-[140px] sm:min-w-[160px]"
@@ -37,9 +38,22 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
             <span className="text-white/60 text-xs sm:text-sm">@bogotour_vip</span>
           </a>
 
+          <a
+            href={SOCIAL_LINKS.facebook.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-blue-500/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20 min-w-[140px] sm:min-w-[160px]"
+          >
+            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#1877F2] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <Facebook className="w-7 h-7 sm:w-8 sm:h-8 text-white" aria-hidden="true" />
+            </div>
+            <span className="text-white font-semibold text-sm sm:text-base">Facebook</span>
+            <span className="text-white/60 text-xs sm:text-sm">{SOCIAL_LINKS.facebook.handle}</span>
+          </a>
+
           {/* TikTok */}
           <a
-            href="https://www.tiktok.com/@bogotourvip"
+            href={SOCIAL_LINKS.tiktok.url}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-white/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-white/20 min-w-[140px] sm:min-w-[160px]"
@@ -55,7 +69,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
 
           {/* Google Reviews */}
           <a
-            href="https://g.page/r/Ceve1MQYCbOzECE/review"
+            href={SOCIAL_LINKS.googleWriteReview.url}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-blue-500/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20 min-w-[140px] sm:min-w-[160px]"
@@ -69,7 +83,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
 
           {/* TripAdvisor */}
           <a
-            href="https://www.tripadvisor.co/Attraction_Review-g294074-d25572583-Reviews-BogotourVIP-Bogota.html"
+            href={SOCIAL_LINKS.tripadvisor.url}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 sm:p-8 bg-gradient-to-br from-white/10 to-white/5 rounded-2xl border border-white/10 hover:border-green-500/50 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-green-500/20 min-w-[140px] sm:min-w-[160px]"

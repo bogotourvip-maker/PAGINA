@@ -3,6 +3,7 @@
 import Image from "next/image"
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "lucide-react"
 import { SERVICES_INDEX_HREF, toSiteLang } from "@/lib/featured-tours"
+import { SOCIAL_LINKS } from "@/lib/social-links"
 
 const WHATSAPP_LINK = {
   es: "https://wa.me/573108677635?text=Hola%20BogotourVIP%2C%20quiero%20cotizar%20tu%20servicio.%20%C2%BFMe%20pueden%20ayudar%20con%20la%20informaci%C3%B3n%20y%20el%20precio%3F",
@@ -126,22 +127,42 @@ export function Footer({ language = "es" }: { language?: string }) {
             <p className="text-sm text-gray-400 leading-relaxed mb-5">{c.about}</p>
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/bogotour_vip"
+                href={SOCIAL_LINKS.instagram.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4af37] flex items-center justify-center transition-colors duration-300"
-                aria-label="Instagram"
+                aria-label={SOCIAL_LINKS.instagram.label}
               >
-                <Instagram className="w-4 h-4" />
+                <Instagram className="w-4 h-4" aria-hidden="true" />
               </a>
               <a
-                href="https://www.facebook.com/bogotourvip"
+                href={SOCIAL_LINKS.facebook.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4af37] flex items-center justify-center transition-colors duration-300"
-                aria-label="Facebook"
+                aria-label={SOCIAL_LINKS.facebook.label}
               >
-                <Facebook className="w-4 h-4" />
+                <Facebook className="w-4 h-4" aria-hidden="true" />
+              </a>
+              <a
+                href={SOCIAL_LINKS.tiktok.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4af37] flex items-center justify-center transition-colors duration-300"
+                aria-label={SOCIAL_LINKS.tiktok.label}
+              >
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                </svg>
+              </a>
+              <a
+                href={SOCIAL_LINKS.tripadvisor.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#d4af37] flex items-center justify-center transition-colors duration-300"
+                aria-label={SOCIAL_LINKS.tripadvisor.label}
+              >
+                <MapPin className="w-4 h-4" aria-hidden="true" />
               </a>
               <a
                 href={whatsapp}

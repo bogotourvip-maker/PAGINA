@@ -4,6 +4,7 @@ import { Geist } from "next/font/google"
 import localFont from "next/font/local"
 import Script from "next/script"
 import { headers } from "next/headers"
+import { SOCIAL_PROFILE_URLS } from "@/lib/social-links"
 import "./globals.css"
 
 const _geist = Geist({
@@ -204,12 +205,7 @@ export default async function RootLayout({
                 opens: "00:00",
                 closes: "23:59",
               },
-              sameAs: [
-                "https://www.instagram.com/bogotour_vip",
-                "https://www.tiktok.com/@bogotourvip",
-                "https://www.tripadvisor.co/Attraction_Review-g294074-d25572583-Reviews-BogotourVIP-Bogota.html",
-                "https://maps.app.goo.gl/5FJWqr7cSnTa4UGG6",
-              ],
+              sameAs: SOCIAL_PROFILE_URLS,
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
                 name: "Tours y Transporte Turistico en Bogota",
