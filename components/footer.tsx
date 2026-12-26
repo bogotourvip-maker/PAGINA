@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "lucide-react"
-import { SERVICES_INDEX_HREF, toSiteLang } from "@/lib/featured-tours"
+import { toSiteLang } from "@/lib/featured-tours"
 import { SOCIAL_LINKS } from "@/lib/social-links"
 
 const WHATSAPP_LINK = {
@@ -42,7 +42,7 @@ const COPY = {
     ],
     links: [
       { label: "Inicio", href: "/" },
-      { label: "Tours", href: SERVICES_INDEX_HREF.es },
+      { label: "Tours", href: "/servicios" },
       { label: "Blog", href: "/blog" },
       { label: "Galería", href: "/#galeria" },
       { label: "Cotización", href: "/#cotizacion" },
@@ -74,7 +74,7 @@ const COPY = {
     ],
     links: [
       { label: "Home", href: "/en" },
-      { label: "Tours", href: SERVICES_INDEX_HREF.en },
+      { label: "Tours", href: "/en/tours" },
       { label: "Gallery", href: "/en#galeria" },
       { label: "Quote", href: "/en#cotizacion" },
     ],
