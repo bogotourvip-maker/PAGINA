@@ -5,7 +5,8 @@ import { Star, ExternalLink } from "lucide-react"
 
 const GOOGLE_PLACE_CID = "10206797686157246925"
 const GOOGLE_WRITE_REVIEW_URL = "https://g.page/r/Ceve1MQYCbOzECE/review"
-const GOOGLE_READ_REVIEWS_URL = `https://www.google.com/maps?cid=${GOOGLE_PLACE_CID}`
+const GOOGLE_READ_REVIEWS_URL =
+  "https://www.google.com/maps/place/BOGOTOURVIP/@4.6486206,-74.2726164,11z/data=!4m8!3m7!1s0xa1fae1a87065e3f7:0xb3b30918c4d4deeb!8m2!3d4.6482976!4d-74.107807!9m1!1b1!16s%2Fg%2F11wwp4lysv?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
 const GOOGLE_EMBED_URL = `https://maps.google.com/maps?cid=${GOOGLE_PLACE_CID}&output=embed`
 
 const copy = {
