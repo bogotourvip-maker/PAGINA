@@ -7,7 +7,7 @@ export const SOCIAL_LINKS = {
     label: "TripAdvisor",
   },
   googleMaps: { url: "https://maps.app.goo.gl/5FJWqr7cSnTa4UGG6", label: "Google Maps" },
-  googleWriteReview: { url: "https://g.page/r/Ceve1MQYCbOzECE/review", label: "Google" },
+  googleWriteReview: { url: "https://g.page/r/Ceve1MQYCbOzEAE/review", label: "Google" },
 } as const
 
 export const SOCIAL_PROFILE_URLS = [
