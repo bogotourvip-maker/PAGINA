@@ -2,7 +2,6 @@
 
 import Image from "next/image"
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "lucide-react"
-import { toSiteLang } from "@/lib/featured-tours"
 import { SOCIAL_LINKS } from "@/lib/social-links"
 
 const WHATSAPP_LINK = {
@@ -82,7 +81,7 @@ const COPY = {
 }
 
 export function Footer({ language = "es" }: { language?: string }) {
-  const lang = toSiteLang(language)
+  const lang: "es" | "en" = language === "es" ? "es" : "en"
   const c = COPY[lang]
   const whatsapp = WHATSAPP_LINK[lang]
   const currentYear = new Date().getFullYear()
