@@ -3,9 +3,7 @@
 import { Star, MessageSquare, Shield, Clock, Users, Car } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
 import { useScrollAnimation, useCountUp } from "@/hooks/use-scroll-animation"
-
-const WHATSAPP_LINK =
-  "https://wa.me/573108677635?text=Hola%20BogotourVIP%2C%20quiero%20cotizar%20tu%20servicio.%20%C2%BFMe%20pueden%20ayudar%20con%20la%20informacion%20y%20el%20precio%3F"
+import { SOCIAL_LINKS } from "@/lib/social-links"
 
 interface GoogleReviewsWidgetProps {
   translations: any
@@ -108,7 +106,7 @@ export function GoogleReviewsWidget({ translations: t }: GoogleReviewsWidgetProp
             </div>
             <p className="text-white text-sm sm:text-base font-medium">{t.whyGoal}</p>
             <a
-              href={WHATSAPP_LINK}
+              href={SOCIAL_LINKS.googleWriteReview.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#d4af37] text-black px-6 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#f0c54a] transition-colors duration-300"
