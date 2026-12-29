@@ -1,11 +1,11 @@
 "use client"
 
 import type React from "react"
-import { useState, useEffect } from "react"
+import { useState, useEffect, useRef } from "react"
 import dynamic from "next/dynamic"
 import { useRouter } from "next/navigation"
 import { rememberLanguage } from "@/components/lang-toggle"
-import { translations } from "@/lib/translations"
+import { LANGUAGES, loadTranslations, type Language, type Translations } from "@/lib/i18n"
 import { Header } from "@/components/header"
 import { HeroSection } from "@/components/hero-section"
 import { MarqueeSection } from "@/components/marquee-section"
@@ -34,11 +34,27 @@ const Footer = dynamic(() => import("@/components/footer").then(m => ({ default:
 const WHATSAPP_LINK =
   "https://wa.me/573108677635?text=Hola%20BogotourVIP%2C%20quiero%20cotizar%20tu%20servicio.%20%C2%BFMe%20pueden%20ayudar%20con%20la%20informacion%20y%20el%20precio%3F"
 
-type HomeLanguage = keyof typeof translations
+type HomeLanguage = Language
 
-export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLanguage }) {
+export function HomePage({
+  initialLanguage = "es",
+  initialTranslations,
+}: {
+  initialLanguage?: HomeLanguage
+  initialTranslations: Translations
+}) {
   const [language, setLanguage] = useState<HomeLanguage>(initialLanguage)
-  const t = translations[language]
+  const [t, setT] = useState<Translations>(initialTranslations)
+  const requestedLanguage = useRef<HomeLanguage>(initialLanguage)
+
+  const applyLanguage = (lang: HomeLanguage) => {
+    requestedLanguage.current = lang
+    loadTranslations(lang).then((next) => {
+      if (requestedLanguage.current !== lang) return
+      setT(next)
+      setLanguage(lang)
+    })
+  }
   const [showChatbot, setShowChatbot] = useState(false)
   const router = useRouter()
 
@@ -48,17 +64,18 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
   // En /en el idioma lo define la URL, para que Google y el visitante vean la misma version.
   useEffect(() => {
     if (initialLanguage !== "es") return
-    const supported: (keyof typeof translations)[] = ["es", "en", "fr", "de", "pt", "it", "zh"]
-    const saved = localStorage.getItem("preferredLanguage") as keyof typeof translations | null
-    const browserLang = navigator.language.slice(0, 2).toLowerCase() as keyof typeof translations
+    const supported = LANGUAGES
+    const saved = localStorage.getItem("preferredLanguage") as HomeLanguage | null
+    const browserLang = navigator.language.slice(0, 2).toLowerCase() as HomeLanguage
     const detected = saved && supported.includes(saved) ? saved : supported.includes(browserLang) ? browserLang : null
     if (!detected) return
     // English has its own indexable URL; never auto-redirect to it, the visitor uses the ES/EN switch.
     if (detected === "en") return
-    setLanguage(detected)
+    if (detected === initialLanguage) return
+    applyLanguage(detected)
   }, [initialLanguage])
 
-  const handleSetLanguage = (lang: keyof typeof translations) => {
+  const handleSetLanguage = (lang: HomeLanguage) => {
     rememberLanguage(lang)
     if (lang === "en" && initialLanguage !== "en") {
       router.push("/en")
@@ -68,7 +85,7 @@ export function HomePage({ initialLanguage = "es" }: { initialLanguage?: HomeLan
       router.push("/")
       return
     }
-    setLanguage(lang)
+    applyLanguage(lang)
   }
 
   const scrollToCotizacion = (e?: React.MouseEvent<HTMLAnchorElement>) => {

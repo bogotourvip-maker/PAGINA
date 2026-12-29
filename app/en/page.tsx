@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { HomePage } from "@/components/home-page"
+import { en } from "@/lib/i18n/en"
 
 export const metadata: Metadata = {
   title: "Bogotá Private Tours & Airport Transfer | Bilingual Guides",
@@ -63,7 +64,7 @@ export default function EnglishHomePage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <HomePage initialLanguage="en" />
+      <HomePage initialLanguage="en" initialTranslations={en} />
     </>
   )
 }

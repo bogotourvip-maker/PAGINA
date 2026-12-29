@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { HomePage } from "@/components/home-page"
+import { es } from "@/lib/i18n/es"
 
 export const metadata: Metadata = {
   alternates: {
@@ -13,5 +14,5 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  return <HomePage initialLanguage="es" />
+  return <HomePage initialLanguage="es" initialTranslations={es} />
 }
