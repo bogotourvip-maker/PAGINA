@@ -45,7 +45,7 @@ export function TestimonialsSection({ translations: t }: TestimonialsSectionProp
       name: "Google Reviews",
       rating: "4.9",
       count: "120+",
-      href: "https://www.google.com/maps?cid=10206797686157246925",
+      href: "https://www.google.com/maps/place/BOGOTOURVIP/@4.6482976,-147.935932,3z/data=!4m12!1m3!11m2!2sLhtcL98gvYDVlWnd-w_r7G-b9Y_l3g!3e1!3m7!1s0xa1fae1a87065e3f7:0xb3b30918c4d4deeb!8m2!3d4.6482976!4d-74.107807!9m1!1b1!16s%2Fg%2F11wwp4lysv?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     },
     {
       logo: "/logos/tripadvisor.svg",
