@@ -26,6 +26,7 @@ const DESTINATIONS: FeaturedTour[] = [
 ]
 
 const HERO_VIDEO = "/videos/bogota-experiencia-vip.mp4"
+const HERO_VIDEO_MOBILE = "/videos/bogota-experiencia-vip-mobile.mp4"
 const HERO_POSTER = "/images/bogota-skyline-panorama.webp"
 
 const COPY = {
@@ -77,7 +78,6 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
         <video
           ref={videoRef}
           className="absolute inset-0 h-full w-full object-cover"
-          src={HERO_VIDEO}
           poster={HERO_POSTER}
           autoPlay
           muted
@@ -87,7 +87,10 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
           aria-hidden="true"
           onPlay={() => setPlaying(true)}
           onPause={() => setPlaying(false)}
-        />
+        >
+          <source src={HERO_VIDEO_MOBILE} type="video/mp4" media="(max-width: 767px)" />
+          <source src={HERO_VIDEO} type="video/mp4" />
+        </video>
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/20 to-transparent" />
       </div>
