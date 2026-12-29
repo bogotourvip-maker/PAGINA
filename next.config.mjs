@@ -52,9 +52,14 @@ const nextConfig = {
   ],
   headers: async () => [
     {
-      source: "/:all*(svg|jpg|jpeg|png|webp|gif|ico|mp4|webm)",
+      source: "/:file((?:.*/)?[^/]+\\.(?:svg|jpg|jpeg|png|webp|avif|gif|ico|mp4|webm))",
       headers: [
-        { key: "Cache-Control", value: "public, max-age=31536000, immutable" },
+        // Files in public/ keep their names when replaced, so browsers only hold them for a day.
+        // The Vercel CDN keeps them longer because each deploy purges it.
+        {
+          key: "Cache-Control",
+          value: "public, max-age=86400, s-maxage=31536000, stale-while-revalidate=604800",
+        },
       ],
     },
   ],
