@@ -3,7 +3,6 @@
 import { useState, useEffect, useCallback, useRef } from "react"
 import Image from "next/image"
 import { MessageCircle, ArrowRight } from "lucide-react"
-import { FullImage } from "@/components/full-image"
 import { FEATURED_TOURS, toSiteLang, type FeaturedTour } from "@/lib/featured-tours"
 
 interface HeroSectionProps {
@@ -36,14 +35,18 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
   const [active, setActive] = useState(0)
   const [started, setStarted] = useState(false)
   const [paused, setPaused] = useState(false)
+  const [visited, setVisited] = useState<number[]>([0])
   const touchStartX = useRef(0)
   const lang = toSiteLang(language)
   const copy = COPY[lang]
   const slide = SLIDES[active]
 
+  // Slides stay mounted once shown so the outgoing image can fade out instead of vanishing.
   const goTo = useCallback((index: number) => {
+    const next = (index + SLIDES.length) % SLIDES.length
     setStarted(true)
-    setActive((index + SLIDES.length) % SLIDES.length)
+    setActive(next)
+    setVisited((prev) => (prev.includes(next) ? prev : [...prev, next]))
   }, [])
 
   // Delay autoplay so the first image (LCP) loads without competing for bandwidth.
@@ -67,22 +70,24 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
       <div className="absolute inset-0">
         {SLIDES.map((item, index) => {
           const shouldRender =
-            index === 0 || (started && (index === active || index === (active + 1) % SLIDES.length))
+            visited.includes(index) || (started && index === (active + 1) % SLIDES.length)
           return (
             <div
               key={item.id}
+              aria-hidden={index !== active}
               className={`absolute inset-0 transition-all duration-1000 ease-out ${
                 index === active ? "scale-100 opacity-100" : "scale-105 opacity-0"
               }`}
             >
               {shouldRender && (
-                <FullImage
+                <Image
                   src={item.image}
                   alt={item.name[lang]}
+                  fill
                   priority={index === 0}
                   quality={72}
                   sizes="100vw"
-                  className="object-cover md:object-contain"
+                  className="object-cover"
                 />
               )}
             </div>
