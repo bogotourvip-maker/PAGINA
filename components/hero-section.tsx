@@ -24,7 +24,7 @@ const SLIDES: FeaturedTour[] = [
   ...FEATURED_TOURS,
 ]
 
-const SLIDE_MS = 6000
+const SLIDE_MS = 10000
 
 const COPY = {
   es: { eyebrow: "Tours privados · Guías bilingües", next: "Destino", view: "Ver tour", pick: "Elige tu destino" },
