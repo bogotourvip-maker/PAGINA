@@ -19,7 +19,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
             {t.followUs || "Siguenos en Redes Sociales"}
           </h2>
           <p className="text-sm sm:text-base md:text-lg text-white/70">
-            {t.followUsSubtitle || "Conecta con nosotros y descubre mas experiencias"}
+            {t.followUsSubtitle || "Conecta con nosotros y descubre más experiencias"}
           </p>
         </div>
 
@@ -78,7 +78,7 @@ export function SocialSection({ translations: t }: SocialSectionProps) {
               <Star className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-white" />
             </div>
             <span className="text-white font-semibold text-sm sm:text-base">Google</span>
-            <span className="text-white/60 text-xs sm:text-sm">Calificanos</span>
+            <span className="text-white/60 text-xs sm:text-sm">Califícanos</span>
           </a>
 
           {/* TripAdvisor */}

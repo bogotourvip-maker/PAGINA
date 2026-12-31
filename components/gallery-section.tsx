@@ -240,7 +240,7 @@ export function GallerySection({ translations: t, language }: GallerySectionProp
           onClick={closeLightbox}
           role="dialog"
           aria-modal="true"
-          aria-label={isEn ? "Image gallery" : "Galeria de imagenes"}
+          aria-label={isEn ? "Image gallery" : "Galería de imágenes"}
         >
           <button
             onClick={closeLightbox}

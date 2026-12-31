@@ -55,7 +55,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "¿Los tours están disponibles en inglés y otros idiomas?",
-        a: "Sí. Contamos con guías que hablan español, inglés, francés y portugués. Al reservar por WhatsApp indícanos tu idioma preferido y asignaremos un guía acorde.",
+        a: "Sí. Contamos con guías que hablan español, inglés, francés, portugués e italiano. Al reservar por WhatsApp indícanos tu idioma preferido y asignaremos un guía acorde.",
       },
       {
         q: "¿Cómo reservo un tour o traslado?",
@@ -98,7 +98,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "Are tours available in English and other languages?",
-        a: "Yes. We have guides who speak Spanish, English, French and Portuguese. When you book on WhatsApp, let us know your preferred language and we'll assign a matching guide.",
+        a: "Yes. We have guides who speak Spanish, English, French, Portuguese and Italian. When you book on WhatsApp, let us know your preferred language and we'll assign a matching guide.",
       },
       {
         q: "How do I book a tour or transfer?",
@@ -129,7 +129,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "Les tours sont-ils disponibles en anglais et dans d'autres langues ?",
-        a: "Oui. Nos guides parlent espagnol, anglais, français et portugais. Lors de votre réservation sur WhatsApp, indiquez votre langue préférée.",
+        a: "Oui. Nos guides parlent espagnol, anglais, français, portugais et italien. Lors de votre réservation sur WhatsApp, indiquez votre langue préférée.",
       },
       {
         q: "Comment réserver un tour ou un transfert ?",
@@ -191,7 +191,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "Os tours estão disponíveis em inglês e outros idiomas?",
-        a: "Sim. Temos guias que falam espanhol, inglês, francês e português. Ao reservar no WhatsApp, informe seu idioma preferido.",
+        a: "Sim. Temos guias que falam espanhol, inglês, francês, português e italiano. Ao reservar no WhatsApp, informe seu idioma preferido.",
       },
       {
         q: "Como reservo um tour ou traslado?",
@@ -222,7 +222,7 @@ const copy: Record<Lang, FaqCopy> = {
       },
       {
         q: "I tour sono disponibili in inglese e altre lingue?",
-        a: "Sì. Abbiamo guide che parlano spagnolo, inglese, francese e portoghese. Al momento della prenotazione su WhatsApp, indica la lingua preferita.",
+        a: "Sì. Abbiamo guide che parlano spagnolo, inglese, francese, portoghese e italiano. Al momento della prenotazione su WhatsApp, indica la lingua preferita.",
       },
       {
         q: "Come prenoto un tour o un transfer?",

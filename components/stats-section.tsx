@@ -25,8 +25,8 @@ export function StatsSection() {
   const stats = [
     { icon: Users, value: 5000, suffix: "+", label: "Clientes Satisfechos" },
     { icon: MapPin, value: 50, suffix: "+", label: "Destinos en Colombia" },
-    { icon: Car, value: 15, suffix: "", label: "Vehiculos Premium" },
-    { icon: Star, value: 12, suffix: "", label: "Anos de Experiencia" },
+    { icon: Car, value: 15, suffix: "", label: "Vehículos Premium" },
+    { icon: Star, value: 12, suffix: "", label: "Años de Experiencia" },
   ]
   
   const counts = stats.map((stat) => stat.value)

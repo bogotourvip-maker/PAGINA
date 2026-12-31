@@ -18,7 +18,7 @@ export function DidYouKnowSection({ scrollToCotizacion }: DidYouKnowSectionProps
       <div className="absolute inset-0">
         <Image
           src="/images/imagen-20jpeg-286-29.jpeg"
-          alt="Vista panoramica de Bogota"
+          alt="Vista panorámica de Bogotá"
           fill
           className="object-cover opacity-20"
           quality={60}
@@ -52,7 +52,7 @@ export function DidYouKnowSection({ scrollToCotizacion }: DidYouKnowSectionProps
               <div className="absolute inset-0 rounded-full border border-[#d4af37]/10" />
               {/* Floating badge */}
               <div className="absolute top-4 right-4 bg-[#d4af37] text-black px-4 py-2 rounded-full font-semibold text-sm shadow-lg">
-                +400 anos de historia
+                +400 años de historia
               </div>
             </div>
           </div>
@@ -70,7 +70,7 @@ export function DidYouKnowSection({ scrollToCotizacion }: DidYouKnowSectionProps
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-[1.1]">
-              Bogota fue fundada en{" "}
+              Bogotá fue fundada en{" "}
               <span className="text-[#d4af37]">1538</span>
             </h2>
 
@@ -80,7 +80,7 @@ export function DidYouKnowSection({ scrollToCotizacion }: DidYouKnowSectionProps
             </p>
 
             <p className="text-base sm:text-lg text-white/60 mb-8 leading-relaxed">
-              Con nuestros tours guiados, descubriras los secretos de una ciudad que ha sido testigo de mas de 
+              Con nuestros tours guiados, descubriras los secretos de una ciudad que ha sido testigo de más de 
               cuatro siglos de historia, desde los muiscas hasta la vibrante metropolis moderna de hoy.
             </p>
 

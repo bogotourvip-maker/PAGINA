@@ -50,18 +50,18 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
     e.preventDefault()
 
     if (!nombre || !telefono) {
-      alert("Por favor completa tu nombre y telefono")
+      alert("Por favor completa tu nombre y teléfono")
       return
     }
 
-    const message = `*Nueva Solicitud de Cotizacion BogotourVIP*\n\n` +
+    const message = `*Nueva Solicitud de Cotización BogotourVIP*\n\n` +
       `*Fecha:* ${fecha}\n` +
       `*Pasajeros:* ${pasajeros}\n` +
       `*Maletas:* ${maletas}\n` +
       `*Origen:* ${origen}\n` +
       `*Destino:* ${destino}\n\n` +
       `*Nombre:* ${nombre}\n` +
-      `*Telefono:* ${telefono}\n\n` +
+      `*Teléfono:* ${telefono}\n\n` +
       `*Observaciones:* ${observaciones || "Ninguna"}`
 
     setQuoteMessage(message)
@@ -159,7 +159,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
                     <CheckCircle2 className="w-12 h-12 sm:w-14 sm:h-14 text-green-500" />
                   </div>
                   <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-2">
-                    ¡Tu cotizacion fue enviada!
+                    ¡Tu cotización fue enviada!
                   </h3>
                   {sentViaApi ? (
                     <p className="text-sm sm:text-base text-white/70 mb-6">
@@ -170,7 +170,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
                     <>
                       <p className="text-sm sm:text-base text-white/70 mb-6">
                         Abrimos WhatsApp con nuestro primer asesor. Para una respuesta aun mas rapida, envia la misma
-                        solicitud tambien a nuestro segundo asesor:
+                        solicitud también a nuestro segundo asesor:
                       </p>
                       <Button
                         type="button"
@@ -178,7 +178,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
                         className="w-full bg-green-600 hover:bg-green-700 text-white transition-all duration-300 transform hover:scale-105 h-12 sm:h-14 text-sm sm:text-base font-semibold"
                       >
                         <Send className="mr-2 w-4 h-4 sm:w-5 sm:h-5" />
-                        Enviar tambien al segundo asesor
+                        Enviar también al segundo asesor
                       </Button>
                     </>
                   )}
@@ -187,7 +187,7 @@ export function QuoteForm2Step({ translations: t, WHATSAPP_LINK }: QuoteForm2Ste
                     onClick={resetForm}
                     className="mt-4 text-sm text-white/50 hover:text-white/80 transition-colors underline"
                   >
-                    Hacer otra cotizacion
+                    Hacer otra cotización
                   </button>
                 </div>
               </div>

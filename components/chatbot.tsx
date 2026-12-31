@@ -16,11 +16,11 @@ interface Message {
 const WHATSAPP_NUMBERS = ["573108677635", "573106998224"]
 // El chatbot usa siempre el formato de "cotizar tu servicio"
 const QUOTE_MESSAGE =
-  "Hola BogotourVIP, quiero cotizar tu servicio. ¿Me pueden ayudar con la informacion y el precio?"
+  "Hola BogotourVIP, quiero cotizar tu servicio. ¿Me pueden ayudar con la información y el precio?"
 const quoteLink = (number: string) => `https://wa.me/${number}?text=${encodeURIComponent(QUOTE_MESSAGE)}`
 
 // Saludo de bienvenida + breve resena de servicios que acompana cada respuesta del bot.
-const WELCOME_INTRO = `Bienvenido a BogotourVIP! Tu experiencia de viaje premium en Colombia: transporte privado, tours exclusivos, transfer al aeropuerto y conductores bilingues disponibles 24/7.`
+const WELCOME_INTRO = `Bienvenido a BogotourVIP! Tu experiencia de viaje premium en Colombia: transporte privado, tours exclusivos, transfer al aeropuerto y conductores bilingües disponibles 24/7.`
 
 // Base de conocimiento expandida con IA contextual
 const knowledgeBase = {
@@ -28,32 +28,32 @@ const knowledgeBase = {
     keywords: ["tour", "tours", "paseo", "paseos", "recorrido", "visita", "conocer", "destino", "lugar"],
     response: `Ofrecemos tours exclusivos a los mejores destinos de Colombia:
 
-**Tours en Bogota:**
-- La Candelaria y Centro Historico (4-5 horas)
+**Tours en Bogotá:**
+- La Candelaria y Centro Histórico (4-5 horas)
 - Monserrate + Zona G (6 horas)
-- Zipaquira y Catedral de Sal (5-6 horas)
+- Zipaquirá y Catedral de Sal (5-6 horas)
 
-**Tours fuera de Bogota:**
+**Tours fuera de Bogotá:**
 - Villa de Leyva (dia completo)
 - Laguna de Guatavita (medio dia)
-- Zona Cafetera (2-3 dias)
+- Zona Cafetera (2-3 días)
 
-Todos incluyen transporte privado, guia bilingue opcional y seguro. Deseas que te envie cotizacion personalizada?`,
+Todos incluyen transporte privado, guia bilingue opcional y seguro. Deseas que te envie cotización personalizada?`,
   },
   precios: {
     keywords: ["precio", "precios", "costo", "costos", "tarifa", "tarifas", "cuanto", "valor", "cotizacion", "cotizar"],
     response: `Nuestras tarifas dependen del servicio y destino:
 
-**Transporte en Bogota:**
+**Transporte en Bogotá:**
 - Servicio por hora: desde $80.000 COP/hora
 - Aeropuerto (ida o vuelta): desde $120.000 COP
 
 **Tours con guia:**
 - Tour La Candelaria: desde $350.000 COP (grupo hasta 4)
-- Tour Zipaquira: desde $550.000 COP (grupo hasta 4)
+- Tour Zipaquirá: desde $550.000 COP (grupo hasta 4)
 - Tour Villa de Leyva: desde $900.000 COP
 
-Los precios son aproximados y varian segun numero de personas y temporada. Deseas una cotizacion exacta? Puedo conectarte con un asesor por WhatsApp.`,
+Los precios son aproximados y varian según numero de personas y temporada. Deseas una cotización exacta? Puedo conectarte con un asesor por WhatsApp.`,
   },
   vehiculos: {
     keywords: ["vehiculo", "vehiculos", "carro", "carros", "van", "vans", "camioneta", "transporte", "flota"],
@@ -70,11 +70,11 @@ Los precios son aproximados y varian segun numero de personas y temporada. Desea
 - Asientos en cuero
 - Maxima comodidad
 
-Todos nuestros vehiculos tienen seguro todo riesgo y conductores profesionales bilingues.`,
+Todos nuestros vehículos tienen seguro todo riesgo y conductores profesionales bilingues.`,
   },
   horarios: {
     keywords: ["horario", "horarios", "hora", "horas", "disponible", "disponibilidad", "abierto", "servicio"],
-    response: `Estamos disponibles **24 horas, 7 dias a la semana**.
+    response: `Estamos disponibles **24 horas, 7 días a la semana**.
 
 - Reservas con anticipacion recomendada de 24-48 horas
 - Servicios de emergencia y ultimo minuto disponibles
@@ -96,7 +96,7 @@ Para garantizar disponibilidad en temporada alta (diciembre, Semana Santa, vacac
 **Politica de pago:**
 - Tours: 50% anticipo para confirmar
 - Transporte: pago completo al finalizar
-- Cancelacion gratis hasta 24h antes`,
+- Cancelación gratis hasta 24h antes`,
   },
   idiomas: {
     keywords: ["ingles", "english", "idioma", "idiomas", "bilingue", "hablan", "speak", "language"],
@@ -133,12 +133,12 @@ Servicio disponible 24/7. Necesitas reservar un transfer?`,
     response: `Tu seguridad es nuestra prioridad:
 
 **Garantias:**
-- Todos los vehiculos con seguro todo riesgo
+- Todos los vehículos con seguro todo riesgo
 - Conductores verificados y certificados
-- GPS en tiempo real en todos los vehiculos
+- GPS en tiempo real en todos los vehículos
 - Protocolo de emergencias 24/7
 
-**Bogota es segura para turistas** cuando se toman las precauciones basicas. Nuestros guias te orientaran sobre las mejores practicas durante tu visita.`,
+**Bogotá es segura para turistas** cuando se toman las precauciones basicas. Nuestros guías te orientarán sobre las mejores prácticas durante tu visita.`,
   },
   contacto: {
     keywords: ["contacto", "telefono", "whatsapp", "llamar", "escribir", "hablar", "asesor", "humano"],
@@ -147,11 +147,11 @@ Servicio disponible 24/7. Necesitas reservar un transfer?`,
 **WhatsApp (recomendado):** usa los botones de "Cotizar tu servicio" que aparecen abajo para escribir directo a cualquiera de nuestros dos asesores.
 Respuesta inmediata de un asesor real.
 
-**Tambien puedes:**
-- Llenar el formulario de cotizacion en esta pagina
+**También puedes:**
+- Llenar el formulario de cotización en esta página
 - Escribirnos a nuestras redes sociales
 
-Usa los botones "Cotizar con Asesor 1" o "Cotizar con Asesor 2" aqui abajo para empezar.`,
+Usa los botones "Cotizar con Asesor 1" o "Cotizar con Asesor 2" aquí abajo para empezar.`,
   },
 }
 
@@ -168,12 +168,12 @@ function analyzeQuery(input: string): string {
 
   // Saludos
   if (/^(hola|hey|hi|buenos|buenas|saludos|ola)/i.test(lowerInput)) {
-    return "Hola! Soy el asistente virtual de BogotourVIP. Puedo ayudarte con informacion sobre tours, precios, vehiculos, horarios y mas. En que puedo asistirte hoy?"
+    return "Hola! Soy el asistente virtual de BogotourVIP. Puedo ayudarte con información sobre tours, precios, vehículos, horarios y mas. En que puedo asistirte hoy?"
   }
 
   // Agradecimientos
   if (/(gracias|thanks|thank you|agradec)/i.test(lowerInput)) {
-    return "Con mucho gusto! Si tienes mas preguntas, aqui estoy para ayudarte. Tambien puedes contactar a un asesor por WhatsApp para atencion personalizada."
+    return "Con mucho gusto! Si tienes mas preguntas, aquí estoy para ayudarte. También puedes contactar a un asesor por WhatsApp para atención personalizada."
   }
 
   // Despedidas
@@ -182,22 +182,22 @@ function analyzeQuery(input: string): string {
   }
 
   // Respuesta por defecto mejorada
-  return `No encontre informacion especifica sobre eso, pero puedo ayudarte con:
+  return `No encontre información especifica sobre eso, pero puedo ayudarte con:
 
-- **Tours y destinos** en Bogota y Colombia
+- **Tours y destinos** en Bogotá y Colombia
 - **Precios y cotizaciones** personalizadas
-- **Vehiculos y flota** disponible
+- **Vehículos y flota** disponible
 - **Transfer aeropuerto** y traslados
 - **Formas de pago** aceptadas
 
-O si prefieres, puedo conectarte con un asesor humano por WhatsApp para atencion personalizada. Que te gustaria saber?`
+O si prefieres, puedo conectarte con un asesor humano por WhatsApp para atención personalizada. Que te gustaria saber?`
 }
 
 const quickActions = [
-  { icon: MapPin, label: "Tours", query: "Que tours ofrecen?" },
+  { icon: MapPin, label: "Tours", query: "¿Qué tours ofrecen?" },
   { icon: DollarSign, label: "Precios", query: "Cuales son los precios?" },
-  { icon: Car, label: "Vehiculos", query: "Que vehiculos tienen?" },
-  { icon: Clock, label: "Horarios", query: "Cual es su horario?" },
+  { icon: Car, label: "Vehículos", query: "¿Qué vehículos tienen?" },
+  { icon: Clock, label: "Horarios", query: "¿Cuál es su horario?" },
   { icon: Globe, label: "English", query: "Do you speak English?" },
 ]
 
@@ -206,7 +206,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "welcome",
-      text: "Hola! Soy tu asistente virtual de BogotourVIP. Estoy aqui para ayudarte a planificar tu viaje perfecto por Colombia. Que te gustaria saber?",
+      text: "Hola! Soy tu asistente virtual de BogotourVIP. Estoy aquí para ayudarte a planificar tu viaje perfecto por Colombia. Que te gustaria saber?",
       sender: "bot",
       timestamp: new Date(),
     },

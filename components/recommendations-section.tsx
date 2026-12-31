@@ -8,36 +8,36 @@ import { Button } from "@/components/ui/button"
 const recommendations = {
   centro: {
     hotels: [
-      { name: "Hotel de la Opera", stars: 5, highlight: "En pleno centro historico, arquitectura colonial restaurada" },
+      { name: "Hotel de la Opera", stars: 5, highlight: "En pleno centro histórico, arquitectura colonial restaurada" },
       { name: "Casa Medina", stars: 5, highlight: "Elegancia clasica bogotana, servicio excepcional" },
       { name: "Selina La Candelaria", stars: 4, highlight: "Moderno y social, perfecto para viajeros jovenes" },
     ],
     restaurants: [
       { name: "Mini-Mal", highlight: "Alta cocina colombiana contemporanea, ingredientes locales" },
-      { name: "La Puerta Falsa", highlight: "Tradicion desde 1816, el mejor chocolate santafereno" },
-      { name: "Prudencia", highlight: "Cocina de autor con vista a la Plaza de Bolivar" },
+      { name: "La Puerta Falsa", highlight: "Tradición desde 1816, el mejor chocolate santafereno" },
+      { name: "Prudencia", highlight: "Cocina de autor con vista a la Plaza de Bolívar" },
     ],
     shopping: [
-      { name: "Centro Comercial Gran Estacion", highlight: "El mas grande de Colombia, todas las marcas" },
-      { name: "Mercado de las Pulgas", highlight: "Antiguedades y artesanias los domingos en Usaquen" },
+      { name: "Centro Comercial Gran Estación", highlight: "El más grande de Colombia, todas las marcas" },
+      { name: "Mercado de las Pulgas", highlight: "Antiguedades y artesanias los domingos en Usaquén" },
       { name: "Pasaje Rivas", highlight: "Artesanias tradicionales colombianas" },
     ],
     attractions: [
-      { name: "Cerro de Monserrate", highlight: "Vista panoramica de toda la ciudad, santuario religioso" },
-      { name: "Museo del Oro", highlight: "La coleccion de oro prehispanico mas grande del mundo" },
-      { name: "Plaza de Bolivar", highlight: "Corazon politico e historico de Colombia" },
+      { name: "Cerro de Monserrate", highlight: "Vista panorámica de toda la ciudad, santuario religioso" },
+      { name: "Museo del Oro", highlight: "La coleccion de oro prehispanico más grande del mundo" },
+      { name: "Plaza de Bolívar", highlight: "Corazon politico e histórico de Colombia" },
     ],
   },
   norte: {
     hotels: [
-      { name: "Four Seasons Bogota", stars: 5, highlight: "El hotel mas lujoso de Colombia, spa de clase mundial" },
-      { name: "JW Marriott Bogota", stars: 5, highlight: "Elegancia moderna, ubicacion privilegiada" },
-      { name: "Hilton Bogota", stars: 5, highlight: "Vista espectacular, centro de negocios premium" },
+      { name: "Four Seasons Bogotá", stars: 5, highlight: "El hotel más lujoso de Colombia, spa de clase mundial" },
+      { name: "JW Marriott Bogotá", stars: 5, highlight: "Elegancia moderna, ubicación privilegiada" },
+      { name: "Hilton Bogotá", stars: 5, highlight: "Vista espectacular, centro de negocios premium" },
     ],
     restaurants: [
-      { name: "Harry Sasson", highlight: "El chef mas famoso de Colombia, fusion internacional" },
+      { name: "Harry Sasson", highlight: "El chef más famoso de Colombia, fusion internacional" },
       { name: "Criterion", highlight: "Cocina francesa de alta gama, ambiente sofisticado" },
-      { name: "La Mar", highlight: "El mejor ceviche y cocina peruana de Bogota" },
+      { name: "La Mar", highlight: "El mejor ceviche y cocina peruana de Bogotá" },
     ],
     shopping: [
       { name: "Centro Comercial Andino", highlight: "Boutiques de lujo y marcas internacionales" },
@@ -45,16 +45,16 @@ const recommendations = {
       { name: "Atlantis Plaza", highlight: "Moda de disenador y arte contemporaneo" },
     ],
     attractions: [
-      { name: "Parque de Usaquen", highlight: "Mercado de pulgas dominical, ambiente bohemio" },
+      { name: "Parque de Usaquén", highlight: "Mercado de pulgas dominical, ambiente bohemio" },
       { name: "Hacienda Santa Barbara", highlight: "Centro comercial en hacienda colonial restaurada" },
       { name: "Parque de la 93", highlight: "El parque mas elegante, rodeado de restaurantes" },
     ],
   },
   zonag: {
     hotels: [
-      { name: "W Bogota", stars: 5, highlight: "Diseno vanguardista, rooftop bar espectacular" },
+      { name: "W Bogotá", stars: 5, highlight: "Diseño vanguardista, rooftop bar espectacular" },
       { name: "Hotel B.O.G.", stars: 5, highlight: "Boutique de lujo, arquitectura contemporanea" },
-      { name: "Click Clack Hotel", stars: 4, highlight: "Diseno innovador, ambiente joven y moderno" },
+      { name: "Click Clack Hotel", stars: 4, highlight: "Diseño innovador, ambiente joven y moderno" },
     ],
     restaurants: [
       { name: "Leo Cocina y Cava", highlight: "2 Estrellas Michelin, la chef Leonor Espinosa" },

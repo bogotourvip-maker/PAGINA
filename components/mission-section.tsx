@@ -16,7 +16,7 @@ export function MissionSection({ translations: t, scrollToCotizacion }: MissionS
   const features = [
     { icon: Award, text: "Servicio Premium Certificado" },
     { icon: Clock, text: "Disponibilidad 24/7" },
-    { icon: Users, text: "Conductores Bilingues" },
+    { icon: Users, text: "Conductores Bilingües" },
     { icon: CheckCircle, text: "Seguro Todo Riesgo" },
   ]
 
@@ -37,7 +37,7 @@ export function MissionSection({ translations: t, scrollToCotizacion }: MissionS
               <span className="text-[#d4af37]">experiencia inolvidable</span>
             </h2>
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
-              En BogotourVIP nos dedicamos a ofrecer servicios de transporte turistico de alta calidad, 
+              En BogotourVIP nos dedicamos a ofrecer servicios de transporte turístico de alta calidad, 
               combinando seguridad, confort y conocimiento local para que descubras lo mejor de Colombia.
             </p>
 
@@ -67,7 +67,7 @@ export function MissionSection({ translations: t, scrollToCotizacion }: MissionS
               size="lg"
               className="bg-[#d4af37] text-black hover:bg-[#f0c54a] transition-all duration-300 transform hover:scale-105 text-base sm:text-lg px-8 py-4 h-auto font-semibold shadow-lg hover:shadow-[0_8px_30px_rgba(212,175,55,0.4)]"
             >
-              Solicitar Cotizacion
+              Solicitar Cotización
             </Button>
           </div>
 

@@ -184,7 +184,7 @@ export function TestimonialsSection({ translations: t }: TestimonialsSectionProp
           <div className="text-center p-4 bg-white/5 rounded-xl border border-white/10">
             <Star className="w-6 h-6 text-[#d4af37] mx-auto mb-2" />
             <p className="text-lg sm:text-xl font-bold text-white">10+</p>
-            <p className="text-xs text-white/50">Anos de experiencia</p>
+            <p className="text-xs text-white/50">Años de experiencia</p>
           </div>
           <div className="text-center p-4 bg-white/5 rounded-xl border border-white/10">
             <Shield className="w-6 h-6 text-[#d4af37] mx-auto mb-2" />

@@ -13,7 +13,7 @@ export function GoogleReviewsWidget({ translations: t }: GoogleReviewsWidgetProp
   const { ref: sectionRef, isVisible } = useScrollAnimation({ threshold: 0.15 })
   const yearsCount = useCountUp(10)
   const hoursCount = useCountUp(24)
-  const languagesCount = useCountUp(7)
+  const languagesCount = useCountUp(5)
 
   const strengths = [
     {

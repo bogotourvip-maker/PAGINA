@@ -99,7 +99,7 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
         <p className="sr-only">
           Tours en Bogotá y transporte turístico privado: City Tour, Monserrate, La Candelaria, Laguna de Guatavita,
           Catedral de Sal de Zipaquirá, tour de café, tour Villa de Leyva y traslado al aeropuerto El Dorado. Guías que
-          hablan español e inglés. Bogota private tours, city tour and airport transfer with English speaking guides.
+          hablan español e inglés. Bogotá private tours, city tour and airport transfer with English speaking guides.
         </p>
 
         <div className="flex max-w-3xl flex-col items-start gap-6">
@@ -158,7 +158,7 @@ export function HeroSection({ translations, scrollToCotizacion, WHATSAPP_LINK, l
               <strong className="text-base font-bold text-ink-foreground">98%</strong> {translations.statSatisfaction}
             </span>
             <span>
-              <strong className="text-base font-bold text-ink-foreground">7</strong> {translations.statLanguages}
+              <strong className="text-base font-bold text-ink-foreground">5</strong> {translations.statLanguages}
             </span>
           </div>
         </div>

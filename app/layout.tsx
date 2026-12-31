@@ -209,13 +209,13 @@ export default async function RootLayout({
               sameAs: SOCIAL_PROFILE_URLS,
               hasOfferCatalog: {
                 "@type": "OfferCatalog",
-                name: "Tours y Transporte Turistico en Bogota",
+                name: "Tours y Transporte Turístico en Bogotá",
                 itemListElement: [
-                  { "@type": "Offer", name: "City Tour Bogota" },
+                  { "@type": "Offer", name: "City Tour Bogotá" },
                   { "@type": "Offer", name: "Tour Monserrate" },
                   { "@type": "Offer", name: "Tour La Candelaria y Graffiti Tour" },
                   { "@type": "Offer", name: "Tour Laguna de Guatavita" },
-                  { "@type": "Offer", name: "Tour Catedral de Sal de Zipaquira" },
+                  { "@type": "Offer", name: "Tour Catedral de Sal de Zipaquirá" },
                   { "@type": "Offer", name: "Tour de Cafe" },
                   { "@type": "Offer", name: "Tour Villa de Leyva" },
                   { "@type": "Offer", name: "Traslado Aeropuerto El Dorado" },
@@ -254,7 +254,7 @@ export default async function RootLayout({
                     worstRating: "1",
                   },
                   reviewBody:
-                    "Excelente servicio de tours privados en Bogota. Guias bilingues, puntuales y muy profesionales. Recomiendo BogotourVip totalmente.",
+                    "Excelente servicio de tours privados en Bogota. Guías bilingües, puntuales y muy profesionales. Recomiendo BogotourVip totalmente.",
                 },
                 {
                   "@type": "Review",

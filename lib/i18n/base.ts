@@ -14,7 +14,7 @@ export const base = {
   followUs: "",
   followUsSubtitle: "",
   videoEyebrow: "BOGOTA EN VIDEO",
-  videoTitle: "Vive Bogota desde las alturas",
-  videoSubtitle: "Un recorrido aereo por Monserrate, La Candelaria y los rincones que visitaras con nosotros.",
+  videoTitle: "Vive Bogotá desde las alturas",
+  videoSubtitle: "Un recorrido aéreo por Monserrate, La Candelaria y los rincones que visitaras con nosotros.",
   videoCta: "Reproducir video",
 }

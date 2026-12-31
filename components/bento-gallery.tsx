@@ -40,7 +40,7 @@ const galleryImages = [
   },
   {
     src: "/images/img-3590.jpeg",
-    alt: "Pareja en mirador de Bogota",
+    alt: "Pareja en mirador de Bogotá",
     span: "col-span-1 row-span-1",
     label: "Miradores",
   },
@@ -52,7 +52,7 @@ const galleryImages = [
   },
   {
     src: "/images/plaza-bolivar-tours-family.jpg",
-    alt: "Familia en Plaza Bolivar",
+    alt: "Familia en Plaza Bolívar",
     span: "col-span-1 row-span-1",
     label: "Tours Familiares",
   },
@@ -70,7 +70,7 @@ export function BentoGallery({ translations: t }: BentoGalleryProps) {
           style={{ transitionProperty: "opacity, transform", transitionDuration: "0.7s", transitionTimingFunction: "ease-out" }}
         >
           <span className="inline-block text-[#d4af37] text-sm sm:text-base font-semibold tracking-wider uppercase mb-4">
-            Galeria
+            Galería
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 leading-[1.1]">
             {t.galleryTitle || "Momentos Inolvidables"}
