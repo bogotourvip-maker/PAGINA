@@ -109,7 +109,7 @@ export function GoogleReviewsWidget({ translations: t }: GoogleReviewsWidgetProp
               href={SOCIAL_LINKS.googleWriteReview.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#d4af37] text-black px-6 py-2.5 rounded-lg font-semibold text-sm hover:bg-[#f0c54a] transition-colors duration-300"
+              className="inline-flex min-h-11 items-center gap-2 bg-[#d4af37] text-black px-6 py-3 rounded-lg font-semibold text-sm hover:bg-[#f0c54a] transition-colors duration-300"
             >
               <MessageSquare className="w-4 h-4" />
               {t.whyLeaveReview}

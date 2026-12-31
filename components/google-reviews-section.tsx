@@ -190,7 +190,7 @@ export function SocialProofSection({ translations: t, language }: SocialProofSec
                 href={GOOGLE_READ_REVIEWS_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-sm font-medium text-neutral-600 hover:text-neutral-900"
+                className="inline-flex min-h-11 items-center gap-1 text-sm font-medium text-neutral-600 hover:text-neutral-900"
               >
                 {c.seeAll}
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />
