@@ -20,7 +20,7 @@ const QUOTE_MESSAGE =
 const quoteLink = (number: string) => `https://wa.me/${number}?text=${encodeURIComponent(QUOTE_MESSAGE)}`
 
 // Saludo de bienvenida + breve resena de servicios que acompana cada respuesta del bot.
-const WELCOME_INTRO = `Bienvenido a BogotourVIP! Tu experiencia de viaje premium en Colombia: transporte privado, tours exclusivos, transfer al aeropuerto y conductores bilingües disponibles 24/7.`
+const WELCOME_INTRO = `¡Bienvenido a BogotourVIP! Tu experiencia de viaje premium en Colombia: transporte privado, tours exclusivos, transfer al aeropuerto y conductores bilingües disponibles 24/7.`
 
 // Base de conocimiento expandida con IA contextual
 const knowledgeBase = {
@@ -34,11 +34,11 @@ const knowledgeBase = {
 - Zipaquirá y Catedral de Sal (5-6 horas)
 
 **Tours fuera de Bogotá:**
-- Villa de Leyva (dia completo)
-- Laguna de Guatavita (medio dia)
+- Villa de Leyva (día completo)
+- Laguna de Guatavita (medio día)
 - Zona Cafetera (2-3 días)
 
-Todos incluyen transporte privado, guia bilingue opcional y seguro. Deseas que te envie cotización personalizada?`,
+Todos incluyen transporte privado, guía bilingüe opcional y seguro. ¿Deseas que te envíe una cotización personalizada?`,
   },
   precios: {
     keywords: ["precio", "precios", "costo", "costos", "tarifa", "tarifas", "cuanto", "valor", "cotizacion", "cotizar"],
@@ -48,12 +48,12 @@ Todos incluyen transporte privado, guia bilingue opcional y seguro. Deseas que t
 - Servicio por hora: desde $80.000 COP/hora
 - Aeropuerto (ida o vuelta): desde $120.000 COP
 
-**Tours con guia:**
+**Tours con guía:**
 - Tour La Candelaria: desde $350.000 COP (grupo hasta 4)
 - Tour Zipaquirá: desde $550.000 COP (grupo hasta 4)
 - Tour Villa de Leyva: desde $900.000 COP
 
-Los precios son aproximados y varian según numero de personas y temporada. Deseas una cotización exacta? Puedo conectarte con un asesor por WhatsApp.`,
+Los precios son aproximados y varían según el número de personas y la temporada. ¿Deseas una cotización exacta? Puedo conectarte con un asesor por WhatsApp.`,
   },
   vehiculos: {
     keywords: ["vehiculo", "vehiculos", "carro", "carros", "van", "vans", "camioneta", "transporte", "flota"],
@@ -68,32 +68,32 @@ Los precios son aproximados y varian según numero de personas y temporada. Dese
 **SUV Ejecutivo (hasta 4 pasajeros)**
 - Perfecto para parejas o viajes de negocios
 - Asientos en cuero
-- Maxima comodidad
+- Máxima comodidad
 
-Todos nuestros vehículos tienen seguro todo riesgo y conductores profesionales bilingues.`,
+Todos nuestros vehículos tienen seguro todo riesgo y conductores profesionales bilingües.`,
   },
   horarios: {
     keywords: ["horario", "horarios", "hora", "horas", "disponible", "disponibilidad", "abierto", "servicio"],
     response: `Estamos disponibles **24 horas, 7 días a la semana**.
 
-- Reservas con anticipacion recomendada de 24-48 horas
-- Servicios de emergencia y ultimo minuto disponibles
+- Reservas con anticipación recomendada de 24-48 horas
+- Servicios de emergencia y último minuto disponibles
 - Recogidas en aeropuerto a cualquier hora
 
-Para garantizar disponibilidad en temporada alta (diciembre, Semana Santa, vacaciones), te recomendamos reservar con al menos 1 semana de anticipacion.`,
+Para garantizar disponibilidad en temporada alta (diciembre, Semana Santa, vacaciones), te recomendamos reservar con al menos 1 semana de anticipación.`,
   },
   pagos: {
     keywords: ["pago", "pagos", "pagar", "efectivo", "tarjeta", "transferencia", "nequi", "daviplata", "anticipo"],
-    response: `Aceptamos multiples formas de pago:
+    response: `Aceptamos múltiples formas de pago:
 
-**Metodos disponibles:**
+**Métodos disponibles:**
 - Efectivo (COP o USD)
-- Tarjeta de credito/debito
+- Tarjeta de crédito/débito
 - Transferencia bancaria
 - Nequi / Daviplata
 - PayPal (para clientes internacionales)
 
-**Politica de pago:**
+**Política de pago:**
 - Tours: 50% anticipo para confirmar
 - Transporte: pago completo al finalizar
 - Cancelación gratis hasta 24h antes`,
@@ -103,11 +103,13 @@ Para garantizar disponibilidad en temporada alta (diciembre, Semana Santa, vacac
     response: `Our team speaks multiple languages!
 
 **Available languages:**
-- Spanish (native)
-- English (fluent)
-- Portuguese (basic)
+- Spanish
+- English
+- French
+- Portuguese
+- Italian
 
-All our tour guides are certified and can provide services in English. Just let us know your preference when booking.
+All our tour guides are certified. Just tell us which of these five languages you prefer when booking. Just let us know your preference when booking.
 
 Would you like me to switch to English for our conversation?`,
   },
@@ -126,19 +128,19 @@ Would you like me to switch to English for our conversation?`,
 - Centro/Candelaria: desde $100.000 COP
 - Zona Sur: desde $140.000 COP
 
-Servicio disponible 24/7. Necesitas reservar un transfer?`,
+Servicio disponible 24/7. ¿Necesitas reservar un transfer?`,
   },
   seguridad: {
     keywords: ["seguro", "seguridad", "confiable", "segura", "peligro", "robo"],
     response: `Tu seguridad es nuestra prioridad:
 
-**Garantias:**
+**Garantías:**
 - Todos los vehículos con seguro todo riesgo
 - Conductores verificados y certificados
 - GPS en tiempo real en todos los vehículos
 - Protocolo de emergencias 24/7
 
-**Bogotá es segura para turistas** cuando se toman las precauciones basicas. Nuestros guías te orientarán sobre las mejores prácticas durante tu visita.`,
+**Bogotá es segura para turistas** cuando se toman las precauciones básicas. Nuestros guías te orientarán sobre las mejores prácticas durante tu visita.`,
   },
   contacto: {
     keywords: ["contacto", "telefono", "whatsapp", "llamar", "escribir", "hablar", "asesor", "humano"],
@@ -168,21 +170,21 @@ function analyzeQuery(input: string): string {
 
   // Saludos
   if (/^(hola|hey|hi|buenos|buenas|saludos|ola)/i.test(lowerInput)) {
-    return "Hola! Soy el asistente virtual de BogotourVIP. Puedo ayudarte con información sobre tours, precios, vehículos, horarios y mas. En que puedo asistirte hoy?"
+    return "¡Hola! Soy el asistente virtual de BogotourVIP. Puedo ayudarte con información sobre tours, precios, vehículos, horarios y más. ¿En qué puedo asistirte hoy?"
   }
 
   // Agradecimientos
   if (/(gracias|thanks|thank you|agradec)/i.test(lowerInput)) {
-    return "Con mucho gusto! Si tienes mas preguntas, aquí estoy para ayudarte. También puedes contactar a un asesor por WhatsApp para atención personalizada."
+    return "¡Con mucho gusto! Si tienes más preguntas, aquí estoy para ayudarte. También puedes contactar a un asesor por WhatsApp para atención personalizada."
   }
 
   // Despedidas
   if (/(adios|bye|chao|hasta luego|nos vemos)/i.test(lowerInput)) {
-    return "Hasta pronto! Fue un placer ayudarte. Si necesitas algo mas, no dudes en escribirme. Buen viaje!"
+    return "¡Hasta pronto! Fue un placer ayudarte. Si necesitas algo más, no dudes en escribirme. ¡Buen viaje!"
   }
 
   // Respuesta por defecto mejorada
-  return `No encontre información especifica sobre eso, pero puedo ayudarte con:
+  return `No encontré información específica sobre eso, pero puedo ayudarte con:
 
 - **Tours y destinos** en Bogotá y Colombia
 - **Precios y cotizaciones** personalizadas
@@ -190,12 +192,12 @@ function analyzeQuery(input: string): string {
 - **Transfer aeropuerto** y traslados
 - **Formas de pago** aceptadas
 
-O si prefieres, puedo conectarte con un asesor humano por WhatsApp para atención personalizada. Que te gustaria saber?`
+O si prefieres, puedo conectarte con un asesor humano por WhatsApp para atención personalizada. ¿Qué te gustaría saber?`
 }
 
 const quickActions = [
   { icon: MapPin, label: "Tours", query: "¿Qué tours ofrecen?" },
-  { icon: DollarSign, label: "Precios", query: "Cuales son los precios?" },
+  { icon: DollarSign, label: "Precios", query: "¿Cuáles son los precios?" },
   { icon: Car, label: "Vehículos", query: "¿Qué vehículos tienen?" },
   { icon: Clock, label: "Horarios", query: "¿Cuál es su horario?" },
   { icon: Globe, label: "English", query: "Do you speak English?" },
@@ -206,7 +208,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "welcome",
-      text: "Hola! Soy tu asistente virtual de BogotourVIP. Estoy aquí para ayudarte a planificar tu viaje perfecto por Colombia. Que te gustaria saber?",
+      text: "¡Hola! Soy tu asistente virtual de BogotourVIP. Estoy aquí para ayudarte a planificar tu viaje perfecto por Colombia. ¿Qué te gustaría saber?",
       sender: "bot",
       timestamp: new Date(),
     },
@@ -280,7 +282,7 @@ export default function Chatbot() {
             <h3 className="font-bold text-sm">Asistente BogotourVIP</h3>
             <p className="text-xs opacity-80 flex items-center gap-1">
               <span className="w-2 h-2 bg-green-600 rounded-full" />
-              En linea - IA Activa
+              En línea - IA Activa
             </p>
           </div>
         </div>
